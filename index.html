@@ -1,0 +1,1670 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KS Digital Dawat — Har Dawat, Ab Digital Andaz Mein!</title>
+    <meta name="description" content="Luxury digital invitation websites by KS Digital Dawat — Founded by Muhammad Hakim. Koh-e-Sulaiman Ki Riwayat • Digital Dawat Ki Shan.">
+
+    <!-- Open Graph / WhatsApp Link Preview Tags -->
+    <meta property="og:title" content="KS Digital Dawat — Har Dawat, Ab Digital Andaz Mein!">
+    <meta property="og:description" content="Royal, mobile-first digital invitation websites for Weddings, Walima, Nikkah, and Deeni Gatherings. Crafted by Muhammad Hakim.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#052419">
+
+    <!-- Inline SVG KS Monogram Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23052419'/%3E%3Crect x='4' y='4' width='56' height='56' rx='11' fill='none' stroke='%23D4AF37' stroke-width='2'/%3E%3Ctext x='32' y='42' text-anchor='middle' fill='%23D4AF37' font-family='Georgia,serif' font-weight='700' font-style='italic' font-size='28'%3EKS%3C/text%3E%3C/svg%3E">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Cormorant Garamond, Inter, Noto Nastaliq Urdu & Noto Naskh Arabic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        emeraldRoyal: '#052419',
+                        forestDeep: '#031811',
+                        forestCard: '#073122',
+                        antiqueGold: '#D4AF37',
+                        goldSoft: '#E6CA6E',
+                        goldDeep: '#A88722',
+                        cream: '#F5E6BE',
+                        ivory: '#FBF7EE',
+                    },
+                    fontFamily: {
+                        serifLuxury: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sansUI: ['"Inter"', 'system-ui', 'sans-serif'],
+                        urdu: ['"Noto Nastaliq Urdu"', '"Noto Naskh Arabic"', 'serif'],
+                        naskh: ['"Noto Naskh Arabic"', 'sans-serif'],
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        /* =========================================================
+           BASE LUXURY AESTHETIC & SUBTLE PAPER GRAIN
+        ========================================================= */
+        :root {
+            --gold-line: rgba(212, 175, 55, 0.25);
+            --gold-line-strong: rgba(212, 175, 55, 0.6);
+        }
+
+        html, body {
+            background-color: #031811;
+            color: #FBF7EE;
+            font-family: 'Inter', system-ui, sans-serif;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.03;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+        }
+
+        .hero-backdrop {
+            background:
+                radial-gradient(ellipse 65% 45% at 15% 0%, rgba(212, 175, 55, 0.09) 0%, transparent 65%),
+                radial-gradient(ellipse 50% 50% at 88% 35%, rgba(5, 36, 25, 0.8) 0%, transparent 70%),
+                #031811;
+        }
+
+        /* =========================================================
+           CRISP URDU (RTL) TYPOGRAPHY & LIGATURE PROTECTION
+        ========================================================= */
+        html[data-lang="ur"] body {
+            font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+            line-height: 2.2;
+            letter-spacing: 0 !important;
+        }
+
+        html[data-lang="ur"] h1,
+        html[data-lang="ur"] h2,
+        html[data-lang="ur"] h3,
+        html[data-lang="ur"] h4,
+        html[data-lang="ur"] .font-serifLuxury {
+            font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif !important;
+            line-height: 2.05 !important;
+            letter-spacing: 0 !important;
+        }
+
+        html[data-lang="ur"] nav a,
+        html[data-lang="ur"] button,
+        html[data-lang="ur"] .ur-crisp,
+        html[data-lang="ur"] .price-num,
+        html[data-lang="ur"] .badge-pill {
+            font-family: 'Noto Naskh Arabic', 'Inter', sans-serif !important;
+            line-height: 1.85 !important;
+            letter-spacing: 0 !important;
+        }
+
+        /* =========================================================
+           REUSABLE LUXURY SURFACES & BUTTONS
+        ========================================================= */
+        .luxury-card {
+            background: rgba(7, 49, 34, 0.5);
+            border: 1px solid var(--gold-line);
+            transition: border-color 0.3s ease, transform 0.3s ease, background-color 0.3s ease;
+        }
+        .luxury-card:hover {
+            border-color: var(--gold-line-strong);
+            background: rgba(7, 49, 34, 0.8);
+            transform: translateY(-2px);
+        }
+
+        .gold-text {
+            background: linear-gradient(135deg, #F5E6BE 0%, #D4AF37 50%, #A88722 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .gold-btn {
+            background: linear-gradient(135deg, #E6CA6E 0%, #D4AF37 55%, #B5922A 100%);
+            color: #031811;
+            transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+        }
+        .gold-btn:hover {
+            filter: brightness(1.06);
+            box-shadow: 0 10px 28px rgba(212, 175, 55, 0.25);
+            transform: translateY(-1px);
+        }
+
+        .section-rule {
+            height: 1px;
+            background: linear-gradient(90deg, transparent 0%, rgba(212, 175, 55, 0.4) 50%, transparent 100%);
+        }
+
+        .phone-bezel {
+            border: 1px solid rgba(212, 175, 55, 0.45);
+            box-shadow: 0 30px 70px -15px rgba(0, 0, 0, 0.75), inset 0 0 0 4px #052419;
+        }
+
+        .filter-btn.active {
+            background-color: #D4AF37;
+            color: #031811;
+            border-color: #D4AF37;
+        }
+
+        input[type="checkbox"]:checked + .check-box {
+            background-color: #D4AF37;
+            border-color: #D4AF37;
+            color: #031811;
+        }
+
+        /* Accordion */
+        .faq-body {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease;
+        }
+        .faq-row.open .faq-body {
+            max-height: 260px;
+        }
+        .faq-row.open .faq-icon {
+            transform: rotate(45deg);
+        }
+    </style>
+</head>
+<body class="hero-backdrop selection:bg-antiqueGold selection:text-forestDeep">
+
+    <!-- =========================================================
+         1. ENLARGED STICKY NAVIGATION BAR
+    ========================================================= -->
+    <header class="sticky top-0 z-50 bg-forestDeep/90 backdrop-blur-md border-b border-antiqueGold/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+            <div class="flex items-center justify-between h-[80px]">
+                <!-- Brand Logo + Name -->
+                <a href="#home" class="flex items-center gap-3.5 shrink-0">
+                    <svg class="w-11 h-11 shrink-0" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="KS Digital Dawat Logo">
+                        <defs>
+                            <linearGradient id="ksGoldGrad" x1="15" y1="10" x2="105" y2="110" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#F5E6BE"/>
+                                <stop offset="55%" stop-color="#D4AF37"/>
+                                <stop offset="100%" stop-color="#A88722"/>
+                            </linearGradient>
+                        </defs>
+                        <!-- Crescent & Star -->
+                        <path d="M60 11C55.8 11 52.5 14.3 52.5 18.5C52.5 22.7 55.8 26 60 26C62.5 26 64.8 24.7 66.2 22.7C63.8 23.6 61 23 59.2 21.1C57.2 19 57.2 15.6 59.2 13.5C60.4 12.2 61.9 11.4 63.6 11.2C62.4 11.1 61.2 11 60 11Z" fill="url(#ksGoldGrad)"/>
+                        <circle cx="65.2" cy="15.8" r="1.6" fill="#F5E6BE"/>
+                        <!-- Open Envelope Flap -->
+                        <path d="M18 52L60 28L102 52" stroke="url(#ksGoldGrad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                        <!-- Koh-e-Sulaiman Mountain Peaks -->
+                        <path d="M26 56L43 40L52 48L60 35L70 47L79 40L94 56" stroke="url(#ksGoldGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M60 35L56.5 45M60 35L64.5 45" stroke="#F5E6BE" stroke-width="1.2" stroke-linecap="round"/>
+                        <!-- Envelope Body -->
+                        <rect x="18" y="52" width="84" height="53" rx="4" stroke="url(#ksGoldGrad)" stroke-width="2.6"/>
+                        <path d="M18 52L50 78M102 52L70 78M18 105L46 81M102 105L74 81" stroke="url(#ksGoldGrad)" stroke-width="1.8" stroke-linecap="round"/>
+                        <!-- Intertwined KS Monogram -->
+                        <text x="60" y="88" text-anchor="middle" fill="url(#ksGoldGrad)" font-family="'Cormorant Garamond', Georgia, serif" font-weight="700" font-style="italic" font-size="33" letter-spacing="-2">KS</text>
+                    </svg>
+                    <div class="leading-tight">
+                        <div class="font-serifLuxury font-bold text-lg sm:text-xl text-cream tracking-[0.1em] uppercase" data-i18n="brandName">KS Digital Dawat</div>
+                        <div class="text-[11px] text-cream/65 hidden sm:block ur-crisp" data-i18n="brandOrigin">Koh-e-Sulaiman • Pakistan</div>
+                    </div>
+                </a>
+
+                <!-- Enlarged High-Contrast Desktop Nav Links -->
+                <nav class="hidden lg:flex items-center gap-7 xl:gap-8 text-[16px] xl:text-[17px] font-semibold text-ivory">
+                    <a href="#home" class="py-2 hover:text-antiqueGold transition whitespace-nowrap" data-i18n="navHome">Home</a>
+                    <a href="#portfolio" class="py-2 hover:text-antiqueGold transition whitespace-nowrap" data-i18n="navPortfolio">Portfolio</a>
+                    <a href="#packages" class="py-2 hover:text-antiqueGold transition whitespace-nowrap" data-i18n="navPackages">Packages</a>
+                    <a href="#calculator" class="py-2 hover:text-antiqueGold transition whitespace-nowrap" data-i18n="navCalculator">Calculator</a>
+                    <a href="#reviews" class="py-2 hover:text-antiqueGold transition whitespace-nowrap" data-i18n="navReviews">Reviews</a>
+                    <a href="#faq" class="py-2 hover:text-antiqueGold transition whitespace-nowrap" data-i18n="navFaq">FAQ</a>
+                </nav>
+
+                <!-- Language Toggle + CTA + Mobile Menu -->
+                <div class="flex items-center gap-3">
+                    <button id="langToggle" type="button" class="ur-crisp px-3.5 py-2 rounded-full border border-antiqueGold/50 bg-emeraldRoyal hover:bg-antiqueGold hover:text-forestDeep text-cream text-xs sm:text-sm font-semibold transition flex items-center gap-2 cursor-pointer" aria-label="Toggle Language">
+                        <i class="fa-solid fa-language text-base"></i>
+                        <span id="langToggleLabel">اردو</span>
+                    </button>
+                    <a href="https://wa.me/923277655240?text=Assalam-o-Alaikum!%20Main%20KS%20Digital%20Dawat%20se%20apna%20digital%20invitation%20banwana%20chahta%20hoon." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-full gold-btn text-xs font-bold ur-crisp">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span data-i18n="navBook">Order Now</span>
+                    </a>
+                    <button id="mobileMenuBtn" type="button" class="lg:hidden p-2.5 rounded-lg border border-antiqueGold/40 text-cream hover:bg-forestCard transition cursor-pointer" aria-label="Open Menu">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Drawer -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-forestDeep border-b border-antiqueGold/25 px-5 pt-2 pb-5 space-y-1">
+            <a href="#home" class="mobile-nav-link block py-3.5 text-base font-semibold text-ivory hover:text-antiqueGold border-b border-antiqueGold/10" data-i18n="navHome">Home</a>
+            <a href="#portfolio" class="mobile-nav-link block py-3.5 text-base font-semibold text-ivory hover:text-antiqueGold border-b border-antiqueGold/10" data-i18n="navPortfolio">Portfolio</a>
+            <a href="#packages" class="mobile-nav-link block py-3.5 text-base font-semibold text-ivory hover:text-antiqueGold border-b border-antiqueGold/10" data-i18n="navPackages">Packages</a>
+            <a href="#calculator" class="mobile-nav-link block py-3.5 text-base font-semibold text-ivory hover:text-antiqueGold border-b border-antiqueGold/10" data-i18n="navCalculator">Calculator</a>
+            <a href="#reviews" class="mobile-nav-link block py-3.5 text-base font-semibold text-ivory hover:text-antiqueGold border-b border-antiqueGold/10" data-i18n="navReviews">Reviews</a>
+            <a href="#faq" class="mobile-nav-link block py-3.5 text-base font-semibold text-ivory hover:text-antiqueGold" data-i18n="navFaq">FAQ</a>
+        </div>
+    </header>
+
+    <!-- =========================================================
+         2. HERO SECTION + INTERACTIVE PHONE MOCKUP
+    ========================================================= -->
+    <section id="home" class="pt-12 pb-20 sm:pt-20 sm:pb-24 px-4 sm:px-6 lg:px-10">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <!-- Left Copy -->
+            <div class="lg:col-span-7 text-center lg:text-start">
+                <div class="badge-pill inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-antiqueGold/35 bg-emeraldRoyal/80 text-cream text-xs font-medium mb-6">
+                    <span class="w-2 h-2 rounded-full bg-antiqueGold"></span>
+                    <span data-i18n="heroEyebrow">Koh-e-Sulaiman Ki Riwayat • Digital Dawat Ki Shan</span>
+                </div>
+
+                <h1 class="font-serifLuxury font-bold text-4xl sm:text-5xl lg:text-[62px] leading-[1.1] text-ivory mb-5" data-i18n="heroTitle">
+                    Har Dawat, Ab <span class="italic gold-text">Digital Andaz</span> Mein!
+                </h1>
+
+                <p class="max-w-xl mx-auto lg:mx-0 text-sm sm:text-base text-cream/85 leading-relaxed mb-8" data-i18n="heroSub">
+                    Skip expensive paper printing and forgettable PDFs. We handcraft royal, mobile-first invitation websites for Weddings, Walima, Nikkah, and Deeni Gatherings — complete with live countdown, Google Maps, personalized guest names, and instant WhatsApp RSVP.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-8">
+                    <a href="#portfolio" class="ur-crisp w-full sm:w-auto px-7 py-4 rounded-xl border border-antiqueGold/50 hover:border-antiqueGold bg-emeraldRoyal text-ivory font-semibold text-sm transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-mobile-screen text-antiqueGold"></i>
+                        <span data-i18n="heroCtaSamples">View Samples</span>
+                    </a>
+                    <a href="https://wa.me/923277655240?text=Assalam-o-Alaikum!%20Mujhe%20apne%20event%20ke%20liye%20KS%20Digital%20Dawat%20ka%20invitation%20chahiye." target="_blank" rel="noopener noreferrer" class="ur-crisp w-full sm:w-auto px-7 py-4 rounded-xl gold-btn font-bold text-sm flex items-center justify-center gap-2.5">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span data-i18n="heroCtaOrder">Order on WhatsApp</span>
+                    </a>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs text-cream/75 ur-crisp">
+                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-shield-halved text-antiqueGold"></i> <span data-i18n="trustDemo">Demo First • 50% Advance</span></span>
+                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-bolt text-antiqueGold"></i> <span data-i18n="trustDelivery">24–48 Hours Delivery</span></span>
+                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-antiqueGold"></i> <span data-i18n="trustPk">Serving All Pakistan</span></span>
+                </div>
+            </div>
+
+            <!-- Right Interactive Phone Mockup -->
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="w-full max-w-[305px] sm:max-w-[325px]">
+                    <div class="flex justify-center gap-2 mb-3">
+                        <button type="button" data-mock="walima" class="hero-mock-tab ur-crisp px-3.5 py-1.5 rounded-full text-xs font-semibold border border-antiqueGold bg-antiqueGold text-forestDeep cursor-pointer" data-i18n="mockWalima">Walima</button>
+                        <button type="button" data-mock="bukhari" class="hero-mock-tab ur-crisp px-3.5 py-1.5 rounded-full text-xs font-semibold border border-antiqueGold/35 text-cream hover:border-antiqueGold cursor-pointer" data-i18n="mockBukhari">Khatm-e-Bukhari</button>
+                        <button type="button" data-mock="nikkah" class="hero-mock-tab ur-crisp px-3.5 py-1.5 rounded-full text-xs font-semibold border border-antiqueGold/35 text-cream hover:border-antiqueGold cursor-pointer" data-i18n="mockNikkah">Nikkah</button>
+                    </div>
+                    <div class="phone-bezel rounded-[2.4rem] p-3 bg-forestDeep relative">
+                        <div class="w-24 h-4 bg-forestDeep rounded-b-xl mx-auto absolute top-3 left-1/2 -translate-x-1/2 z-20 flex items-center justify-center">
+                            <span class="w-10 h-1 rounded-full bg-antiqueGold/30"></span>
+                        </div>
+                        <div id="heroMockScreen" class="rounded-[1.9rem] h-[475px] p-5 pt-10 flex flex-col justify-between text-center border border-antiqueGold/25 relative overflow-hidden" style="background: linear-gradient(180deg, #340D12 0%, #190508 55%, #051610 100%);">
+                            <div class="absolute inset-3 border border-antiqueGold/20 rounded-[1.4rem] pointer-events-none"></div>
+                            <div class="relative z-10">
+                                <div id="mockHeader" class="text-[10px] tracking-[0.2em] uppercase text-cream/90 mb-2">Bismillah-ir-Rahman-ir-Rahim</div>
+                                <div class="w-10 h-px bg-antiqueGold/50 mx-auto mb-3"></div>
+                                <div id="mockGuest" class="text-[11px] text-cream/80 mb-1">Mohtaram Guest Sahab,</div>
+                                <div id="mockTitle" class="font-serifLuxury text-3xl font-bold gold-text leading-tight mt-1">Hamza & Ayesha</div>
+                                <div id="mockSubtitle" class="text-xs text-cream/75 mt-1">Royal Walima Ceremony</div>
+                            </div>
+                            <div class="relative z-10 grid grid-cols-3 gap-2 my-3">
+                                <div class="bg-forestDeep/75 border border-antiqueGold/25 rounded-xl py-2">
+                                    <div id="mcDays" class="font-serifLuxury font-bold text-xl text-cream price-num">14</div>
+                                    <div class="text-[9px] uppercase tracking-widest text-cream/60">Days</div>
+                                </div>
+                                <div class="bg-forestDeep/75 border border-antiqueGold/25 rounded-xl py-2">
+                                    <div id="mcHours" class="font-serifLuxury font-bold text-xl text-cream price-num">08</div>
+                                    <div class="text-[9px] uppercase tracking-widest text-cream/60">Hours</div>
+                                </div>
+                                <div class="bg-forestDeep/75 border border-antiqueGold/25 rounded-xl py-2">
+                                    <div id="mcMins" class="font-serifLuxury font-bold text-xl text-cream price-num">42</div>
+                                    <div class="text-[9px] uppercase tracking-widest text-cream/60">Mins</div>
+                                </div>
+                            </div>
+                            <div class="relative z-10 space-y-2">
+                                <div id="mockDate" class="text-xs font-medium text-ivory">Saturday • 27 December • 7:00 PM</div>
+                                <div id="mockVenue" class="text-[11px] text-cream/70">Pearl Continental Marquee, Multan</div>
+                                <div class="pt-2 flex gap-2">
+                                    <div class="flex-1 py-2 rounded-lg bg-antiqueGold text-forestDeep text-[10px] font-bold"><i class="fa-solid fa-location-dot mr-1"></i>Map</div>
+                                    <div class="flex-1 py-2 rounded-lg border border-antiqueGold/50 text-cream text-[10px] font-semibold"><i class="fa-brands fa-whatsapp mr-1"></i>RSVP</div>
+                                </div>
+                                <div class="pt-2 text-[9px] text-cream/50 tracking-widest uppercase">KS Digital Dawat</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="max-w-6xl mx-auto px-4"><div class="section-rule"></div></div>
+
+    <!-- =========================================================
+         3. PROBLEM VS. SOLUTION
+    ========================================================= -->
+    <section id="compare" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-10">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <div class="text-xs font-semibold uppercase tracking-[0.2em] text-antiqueGold mb-2 ur-crisp" data-i18n="cmpEyebrow">The Smart Shift</div>
+                <h2 class="font-serifLuxury font-bold text-3xl sm:text-5xl text-ivory mb-3" data-i18n="cmpTitle">Paper Cards vs. KS Digital Dawat</h2>
+                <p class="text-sm text-cream/80" data-i18n="cmpSub">Save thousands on printing and give every guest an unforgettable royal experience.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="rounded-2xl border border-ivory/15 bg-forestDeep/80 p-7 sm:p-8">
+                    <div class="flex items-center gap-3 mb-5">
+                        <span class="w-9 h-9 rounded-full bg-red-950/70 border border-red-400/30 text-red-300 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></span>
+                        <h3 class="font-serifLuxury font-bold text-2xl text-cream/85" data-i18n="cmpBadTitle">Traditional Paper & PDF Cards</h3>
+                    </div>
+                    <ul class="space-y-3.5 text-sm text-cream/70">
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-minus text-red-400 mt-1 text-xs"></i><span data-i18n="cmpBad1">Costs Rs. 15,000–50,000+ in printing & courier charges.</span></li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-minus text-red-400 mt-1 text-xs"></i><span data-i18n="cmpBad2">Static PDFs get lost inside busy WhatsApp chats.</span></li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-minus text-red-400 mt-1 text-xs"></i><span data-i18n="cmpBad3">No Google Maps pin — guests keep calling for directions.</span></li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-minus text-red-400 mt-1 text-xs"></i><span data-i18n="cmpBad4">One typo or timing change requires expensive reprinting.</span></li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl border border-antiqueGold/60 bg-emeraldRoyal/90 p-7 sm:p-8">
+                    <div class="flex items-center gap-3 mb-5">
+                        <span class="w-9 h-9 rounded-full bg-antiqueGold text-forestDeep flex items-center justify-center font-bold"><i class="fa-solid fa-check"></i></span>
+                        <h3 class="font-serifLuxury font-bold text-2xl gold-text" data-i18n="cmpGoodTitle">KS Digital Dawat Smart Invite</h3>
+                    </div>
+                    <ul class="space-y-3.5 text-sm text-ivory">
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-check text-antiqueGold mt-1"></i><span data-i18n="cmpGood1">Starts at just Rs. 2,500 — share unlimited times worldwide.</span></li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-check text-antiqueGold mt-1"></i><span data-i18n="cmpGood2">Greets every guest by their own name (?guest=Name).</span></li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-check text-antiqueGold mt-1"></i><span data-i18n="cmpGood3">One-tap Google Maps navigation, countdown & RSVP button.</span></li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-check text-antiqueGold mt-1"></i><span data-i18n="cmpGood4">Instant live edits — update venue or time in minutes.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="max-w-6xl mx-auto px-4"><div class="section-rule"></div></div>
+
+    <!-- =========================================================
+         4. FILTERABLE PORTFOLIO & MOBILE-FRAME MODAL
+    ========================================================= -->
+    <section id="portfolio" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-10">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                <div>
+                    <div class="text-xs font-semibold uppercase tracking-[0.2em] text-antiqueGold mb-2 ur-crisp" data-i18n="portEyebrow">Live Showcase</div>
+                    <h2 class="font-serifLuxury font-bold text-3xl sm:text-5xl text-ivory" data-i18n="portTitle">Featured Digital Invitations</h2>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <button type="button" data-filter="all" class="filter-btn active ur-crisp px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-antiqueGold/40 text-cream cursor-pointer" data-i18n="fltAll">All</button>
+                    <button type="button" data-filter="wedding" class="filter-btn ur-crisp px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-antiqueGold/40 text-cream hover:border-antiqueGold cursor-pointer" data-i18n="fltWedding">Wedding / Walima</button>
+                    <button type="button" data-filter="religious" class="filter-btn ur-crisp px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-antiqueGold/40 text-cream hover:border-antiqueGold cursor-pointer" data-i18n="fltReligious">Religious / Mehfil</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+                <!-- Card 1: Khatm-e-Bukhari -->
+                <article data-cat="religious" class="portfolio-item luxury-card rounded-2xl overflow-hidden flex flex-col">
+                    <div class="h-48 bg-gradient-to-br from-[#0B3B2B] via-[#052419] to-[#031811] p-6 flex flex-col justify-between border-b border-antiqueGold/25">
+                        <span class="badge-pill self-start px-3 py-1 rounded-full bg-antiqueGold text-forestDeep text-[10px] font-bold uppercase" data-i18n="badgeLive">Featured Showcase</span>
+                        <div>
+                            <div class="text-xs text-cream/80 ur-crisp">Multan, Pakistan</div>
+                            <h3 class="font-serifLuxury font-bold text-2xl gold-text">Khatm-e-Bukhari Shareef</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-semibold text-base text-ivory mb-2">Jamia Islamia Anwar-ul-Uloom</h4>
+                            <p class="text-xs sm:text-sm text-cream/75 leading-relaxed mb-5" data-i18n="p1Desc">Royal Emerald & Gold theme with Urdu/English toggle, personalized guest links, live countdown timer, and Google Maps pin.</p>
+                        </div>
+                        <button type="button" data-preview="bukhari" class="open-preview-btn ur-crisp w-full py-3 rounded-xl border border-antiqueGold/50 hover:bg-antiqueGold hover:text-forestDeep text-cream text-xs font-semibold transition flex items-center justify-center gap-2 cursor-pointer">
+                            <i class="fa-solid fa-mobile-screen"></i><span data-i18n="btnPreview">Open Live Preview</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Card 2: Walima -->
+                <article data-cat="wedding" class="portfolio-item luxury-card rounded-2xl overflow-hidden flex flex-col">
+                    <div class="h-48 bg-gradient-to-br from-[#340D12] via-[#1C0609] to-[#052419] p-6 flex flex-col justify-between border-b border-antiqueGold/25">
+                        <span class="badge-pill self-start px-3 py-1 rounded-full border border-antiqueGold/50 text-cream text-[10px] font-bold uppercase" data-i18n="badgeWedding">Wedding Suite</span>
+                        <div>
+                            <div class="text-xs text-cream/80 ur-crisp">Maroon & Antique Gold</div>
+                            <h3 class="font-serifLuxury font-bold text-2xl gold-text">Hamza & Ayesha</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-semibold text-base text-ivory mb-2">Royal Barat & Walima</h4>
+                            <p class="text-xs sm:text-sm text-cream/75 leading-relaxed mb-5" data-i18n="p2Desc">Multi-event schedule tabs, marquee Google Maps directions, photo gallery, dress code note, and one-tap WhatsApp RSVP.</p>
+                        </div>
+                        <button type="button" data-preview="walima" class="open-preview-btn ur-crisp w-full py-3 rounded-xl border border-antiqueGold/50 hover:bg-antiqueGold hover:text-forestDeep text-cream text-xs font-semibold transition flex items-center justify-center gap-2 cursor-pointer">
+                            <i class="fa-solid fa-mobile-screen"></i><span data-i18n="btnPreview">Open Live Preview</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Card 3: Nikkah -->
+                <article data-cat="wedding" class="portfolio-item luxury-card rounded-2xl overflow-hidden flex flex-col">
+                    <div class="h-48 bg-gradient-to-br from-[#12382D] via-[#07261C] to-[#031811] p-6 flex flex-col justify-between border-b border-antiqueGold/25">
+                        <span class="badge-pill self-start px-3 py-1 rounded-full border border-antiqueGold/50 text-cream text-[10px] font-bold uppercase" data-i18n="badgeNikkah">Nikkah Collection</span>
+                        <div>
+                            <div class="text-xs text-cream/80 ur-crisp">Emerald & Ivory Gold</div>
+                            <h3 class="font-serifLuxury font-bold text-2xl gold-text">Bilal & Fatima</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-semibold text-base text-ivory mb-2">Elegant Nikkah Ceremony</h4>
+                            <p class="text-xs sm:text-sm text-cream/75 leading-relaxed mb-5" data-i18n="p3Desc">Graceful calligraphic layout with Dua message, venue map, optional nasheed toggle, and clean WhatsApp share card.</p>
+                        </div>
+                        <button type="button" data-preview="nikkah" class="open-preview-btn ur-crisp w-full py-3 rounded-xl border border-antiqueGold/50 hover:bg-antiqueGold hover:text-forestDeep text-cream text-xs font-semibold transition flex items-center justify-center gap-2 cursor-pointer">
+                            <i class="fa-solid fa-mobile-screen"></i><span data-i18n="btnPreview">Open Live Preview</span>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <div class="max-w-6xl mx-auto px-4"><div class="section-rule"></div></div>
+
+    <!-- =========================================================
+         5. ANCHORED PKR PACKAGES & PAYMENT TRUST STRIP
+    ========================================================= -->
+    <section id="packages" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-10">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <div class="text-xs font-semibold uppercase tracking-[0.2em] text-antiqueGold mb-2 ur-crisp" data-i18n="pkgEyebrow">Transparent Pricing</div>
+                <h2 class="font-serifLuxury font-bold text-3xl sm:text-5xl text-ivory mb-3" data-i18n="pkgTitle">Choose Your Package</h2>
+                <p class="text-sm text-cream/80" data-i18n="pkgSub">Pay 50% advance to start — remaining 50% only after you approve your live demo.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-7 items-stretch">
+                <!-- Basic -->
+                <div class="luxury-card rounded-2xl p-8 flex flex-col">
+                    <div class="mb-6">
+                        <div class="text-xs uppercase tracking-widest text-cream/70 font-semibold ur-crisp" data-i18n="t1Name">Basic</div>
+                        <div class="font-serifLuxury font-bold text-4xl text-ivory mt-2 price-num">Rs. 2,500</div>
+                        <p class="text-xs text-cream/70 mt-1" data-i18n="t1Desc">Great for Aqiqah, Birthday & simple events.</p>
+                    </div>
+                    <ul class="space-y-3 text-sm text-cream/90 mb-8 flex-1">
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-antiqueGold mt-1 text-xs"></i><span data-i18n="t1f1">Clean single-page design</span></li>
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-antiqueGold mt-1 text-xs"></i><span data-i18n="t1f2">Live Countdown & Google Map</span></li>
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-antiqueGold mt-1 text-xs"></i><span data-i18n="t1f3">One language (Urdu or English)</span></li>
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-antiqueGold mt-1 text-xs"></i><span data-i18n="t1f4">WhatsApp RSVP button</span></li>
+                    </ul>
+                    <button type="button" data-pkg="Basic — Rs. 2,500" class="book-pkg-btn ur-crisp w-full py-3.5 rounded-xl border border-antiqueGold/50 hover:bg-antiqueGold hover:text-forestDeep text-cream font-semibold text-sm transition cursor-pointer" data-i18n="btnBookWa">Book on WhatsApp</button>
+                </div>
+
+                <!-- Standard (Most Popular) -->
+                <div class="rounded-2xl border-2 border-antiqueGold bg-forestCard p-8 flex flex-col relative lg:-my-3 shadow-2xl">
+                    <div class="badge-pill absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-antiqueGold text-forestDeep text-[11px] font-bold uppercase whitespace-nowrap" data-i18n="t2Badge">Most Popular</div>
+                    <div class="mb-6 mt-1">
+                        <div class="text-xs uppercase tracking-widest text-goldSoft font-bold ur-crisp" data-i18n="t2Name">Standard</div>
+                        <div class="font-serifLuxury font-bold text-5xl gold-text mt-2 price-num">Rs. 5,000</div>
+                        <div class="mt-2 inline-flex items-center gap-1.5 text-[11px] font-semibold text-antiqueGold bg-antiqueGold/10 border border-antiqueGold/30 px-2.5 py-1 rounded-full ur-crisp">
+                            <i class="fa-solid fa-gift"></i><span data-i18n="t2Bonus">Free QR Code & RSVP Counter</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-3 text-sm text-ivory mb-8 flex-1">
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-antiqueGold mt-1 text-xs"></i><span data-i18n="t2f1">Custom royal theme & typography</span></li>
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-antiqueGold mt-1 text-xs"></i><span data-i18n="t2f2">Urdu / English RTL toggle</span></li>
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-antiqueGold mt-1 text-xs"></i><span data-i18n="t2f3">Personalized guest links (?guest=Name)</span></li>
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-antiqueGold mt-1 text-xs"></i><span data-i18n="t2f4">Event schedule + direct RSVP</span></li>
+                    </ul>
+                    <button type="button" data-pkg="Standard — Rs. 5,000" class="book-pkg-btn ur-crisp w-full py-4 rounded-xl gold-btn font-bold text-sm flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-brands fa-whatsapp text-base"></i><span data-i18n="btnBookWa">Book on WhatsApp</span>
+                    </button>
+                </div>
+
+                <!-- Premium -->
+                <div class="luxury-card rounded-2xl p-8 flex flex-col">
+                    <div class="mb-6">
+                        <div class="text-xs uppercase tracking-widest text-goldSoft font-semibold ur-crisp" data-i18n="t3Name">Premium</div>
+                        <div class="font-serifLuxury font-bold text-4xl text-ivory mt-2 price-num">Rs. 10,000+</div>
+                        <p class="text-xs text-cream/70 mt-1" data-i18n="t3Desc">For grand multi-event weddings & VIP hosts.</p>
+                    </div>
+                    <ul class="space-y-3 text-sm text-cream/90 mb-8 flex-1">
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-antiqueGold mt-1 text-xs"></i><span data-i18n="t3f1">Bespoke atelier design & animations</span></li>
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-antiqueGold mt-1 text-xs"></i><span data-i18n="t3f2">Multi-day events + photo gallery</span></li>
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-antiqueGold mt-1 text-xs"></i><span data-i18n="t3f3">Guest link generator & priority support</span></li>
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-antiqueGold mt-1 text-xs"></i><span data-i18n="t3f4">Custom domain setup support</span></li>
+                    </ul>
+                    <button type="button" data-pkg="Premium — Rs. 10,000+" class="book-pkg-btn ur-crisp w-full py-3.5 rounded-xl border border-antiqueGold/50 hover:bg-antiqueGold hover:text-forestDeep text-cream font-semibold text-sm transition cursor-pointer" data-i18n="btnBookWa">Book on WhatsApp</button>
+                </div>
+            </div>
+
+            <!-- Payment & Delivery Trust Strip -->
+            <div class="mt-12 rounded-2xl border border-antiqueGold/25 bg-forestDeep/75 p-5 sm:p-6 flex flex-wrap items-center justify-center gap-x-8 gap-y-4 text-xs sm:text-sm text-cream ur-crisp">
+                <span class="flex items-center gap-2"><i class="fa-solid fa-mobile-screen-button text-antiqueGold"></i>JazzCash</span>
+                <span class="flex items-center gap-2"><i class="fa-solid fa-wallet text-antiqueGold"></i>EasyPaisa</span>
+                <span class="flex items-center gap-2"><i class="fa-solid fa-building-columns text-antiqueGold"></i><span data-i18n="payBank">Bank Transfer</span></span>
+                <span class="hidden sm:inline text-antiqueGold/40">|</span>
+                <span class="flex items-center gap-2 font-semibold text-goldSoft"><i class="fa-solid fa-bolt text-antiqueGold"></i><span data-i18n="payDelivery">24–48 Hours Delivery</span></span>
+            </div>
+        </div>
+    </section>
+
+    <div class="max-w-6xl mx-auto px-4"><div class="section-rule"></div></div>
+
+    <!-- =========================================================
+         6. INTERACTIVE QUOTE CALCULATOR
+    ========================================================= -->
+    <section id="calculator" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-10">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-10">
+                <div class="text-xs font-semibold uppercase tracking-[0.2em] text-antiqueGold mb-2 ur-crisp" data-i18n="calcEyebrow">Instant Quote</div>
+                <h2 class="font-serifLuxury font-bold text-3xl sm:text-5xl text-ivory mb-2" data-i18n="calcTitle">Interactive Price Calculator</h2>
+                <p class="text-sm text-cream/80" data-i18n="calcSub">Select your base package and add-ons for an instant PKR estimate.</p>
+            </div>
+
+            <div class="luxury-card rounded-2xl p-6 sm:p-9">
+                <div class="mb-7">
+                    <div class="text-xs uppercase tracking-widest text-goldSoft font-semibold mb-3 ur-crisp" data-i18n="calcStep1">1. Choose Base Package</div>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <label class="cursor-pointer">
+                            <input type="radio" name="calcPkg" value="2500" data-label="Basic" class="peer sr-only">
+                            <div class="p-4 rounded-xl border border-antiqueGold/25 bg-forestDeep/70 peer-checked:border-antiqueGold peer-checked:bg-antiqueGold/15 text-center transition">
+                                <div class="text-sm font-semibold text-ivory ur-crisp" data-i18n="t1Name">Basic</div>
+                                <div class="text-sm font-bold text-antiqueGold price-num">Rs. 2,500</div>
+                            </div>
+                        </label>
+                        <label class="cursor-pointer">
+                            <input type="radio" name="calcPkg" value="5000" data-label="Standard" class="peer sr-only" checked>
+                            <div class="p-4 rounded-xl border border-antiqueGold/25 bg-forestDeep/70 peer-checked:border-antiqueGold peer-checked:bg-antiqueGold/15 text-center transition">
+                                <div class="text-sm font-semibold text-ivory ur-crisp" data-i18n="t2Name">Standard</div>
+                                <div class="text-sm font-bold text-antiqueGold price-num">Rs. 5,000</div>
+                            </div>
+                        </label>
+                        <label class="cursor-pointer">
+                            <input type="radio" name="calcPkg" value="10000" data-label="Premium" class="peer sr-only">
+                            <div class="p-4 rounded-xl border border-antiqueGold/25 bg-forestDeep/70 peer-checked:border-antiqueGold peer-checked:bg-antiqueGold/15 text-center transition">
+                                <div class="text-sm font-semibold text-ivory ur-crisp" data-i18n="t3Name">Premium</div>
+                                <div class="text-sm font-bold text-antiqueGold price-num">Rs. 10,000</div>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="mb-8 space-y-2.5">
+                    <div class="text-xs uppercase tracking-widest text-goldSoft font-semibold mb-3 ur-crisp" data-i18n="calcStep2">2. Optional Add-ons</div>
+                    <label class="flex items-center justify-between p-4 rounded-xl border border-antiqueGold/20 bg-forestDeep/50 hover:border-antiqueGold/50 cursor-pointer">
+                        <div class="flex items-center gap-3">
+                            <input type="checkbox" id="optExtraPage" class="calc-addon sr-only" data-price="1500" data-name="Extra Event Page">
+                            <span class="check-box w-5 h-5 rounded border border-antiqueGold/60 flex items-center justify-center text-[10px] text-transparent"><i class="fa-solid fa-check"></i></span>
+                            <span class="text-sm text-ivory" data-i18n="addExtra">Extra Event Page (Mehndi / Barat / Dholki)</span>
+                        </div>
+                        <span class="text-sm font-semibold text-antiqueGold price-num">+ Rs. 1,500</span>
+                    </label>
+                    <label class="flex items-center justify-between p-4 rounded-xl border border-antiqueGold/20 bg-forestDeep/50 hover:border-antiqueGold/50 cursor-pointer">
+                        <div class="flex items-center gap-3">
+                            <input type="checkbox" id="optUrgent" class="calc-addon sr-only" data-price="1500" data-name="Urgent 12-hr Delivery">
+                            <span class="check-box w-5 h-5 rounded border border-antiqueGold/60 flex items-center justify-center text-[10px] text-transparent"><i class="fa-solid fa-check"></i></span>
+                            <span class="text-sm text-ivory" data-i18n="addUrgent">Urgent 12-Hour Express Delivery</span>
+                        </div>
+                        <span class="text-sm font-semibold text-antiqueGold price-num">+ Rs. 1,500</span>
+                    </label>
+                    <label class="flex items-center justify-between p-4 rounded-xl border border-antiqueGold/20 bg-forestDeep/50 hover:border-antiqueGold/50 cursor-pointer">
+                        <div class="flex items-center gap-3">
+                            <input type="checkbox" id="optDomain" class="calc-addon sr-only" data-price="3500" data-name="Custom Domain (.com/.pk)">
+                            <span class="check-box w-5 h-5 rounded border border-antiqueGold/60 flex items-center justify-center text-[10px] text-transparent"><i class="fa-solid fa-check"></i></span>
+                            <span class="text-sm text-ivory" data-i18n="addDomain">Custom Domain (.com / .pk)</span>
+                        </div>
+                        <span class="text-sm font-semibold text-antiqueGold price-num">+ Rs. 3,500</span>
+                    </label>
+                    <label class="flex items-center justify-between p-4 rounded-xl border border-antiqueGold/20 bg-forestDeep/50 hover:border-antiqueGold/50 cursor-pointer">
+                        <div class="flex items-center gap-3">
+                            <input type="checkbox" id="optAudio" class="calc-addon sr-only" data-price="500" data-name="Background Audio/Nasheed">
+                            <span class="check-box w-5 h-5 rounded border border-antiqueGold/60 flex items-center justify-center text-[10px] text-transparent"><i class="fa-solid fa-check"></i></span>
+                            <span class="text-sm text-ivory" data-i18n="addAudio">Background Audio / Nasheed Toggle</span>
+                        </div>
+                        <span class="text-sm font-semibold text-antiqueGold price-num">+ Rs. 500</span>
+                    </label>
+                </div>
+
+                <div class="pt-6 border-t border-antiqueGold/25 flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <div class="text-center sm:text-start">
+                        <div class="text-[11px] uppercase tracking-widest text-cream/70 ur-crisp" data-i18n="calcTotalLbl">Estimated Total</div>
+                        <div id="quoteTotal" class="font-serifLuxury font-bold text-4xl gold-text price-num">Rs. 5,000</div>
+                    </div>
+                    <button id="sendQuoteBtn" type="button" class="ur-crisp w-full sm:w-auto px-7 py-4 rounded-xl gold-btn font-bold text-sm flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span data-i18n="calcSend">Send Quote on WhatsApp</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="max-w-6xl mx-auto px-4"><div class="section-rule"></div></div>
+
+    <!-- =========================================================
+         7. FOUNDER NOTE & 8. CLIENT REVIEWS + SUBMISSION FORM
+    ========================================================= -->
+    <section id="reviews" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-10">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <!-- Founder Note -->
+            <div class="lg:col-span-5 luxury-card rounded-2xl p-8">
+                <div class="text-xs font-semibold uppercase tracking-[0.2em] text-antiqueGold mb-3 ur-crisp" data-i18n="fndEyebrow">Founder's Note</div>
+                <h2 class="font-serifLuxury font-bold text-3xl text-ivory mb-4" data-i18n="fndTitle">Koh-e-Sulaiman Ki Riwayat</h2>
+                <p class="text-sm text-cream/85 leading-relaxed mb-4" data-i18n="fndP1">
+                    "Hospitality (Mehman-Nawazi) from the historic mountains of Koh-e-Sulaiman is the heart of KS Digital Dawat. Every family deserves an invitation that feels royal, respectful, and effortless to share."
+                </p>
+                <p class="text-sm text-cream/85 leading-relaxed mb-6" data-i18n="fndP2">
+                    "When you contact us, you speak directly with me. We build your live demo first so you can order with complete confidence."
+                </p>
+                <div class="border-t border-antiqueGold/25 pt-4 flex items-center justify-between">
+                    <div>
+                        <div class="font-serifLuxury font-bold text-xl gold-text">Muhammad Hakim</div>
+                        <div class="text-xs text-cream/70 ur-crisp" data-i18n="fndRole">Founder & Owner • KS Digital Dawat</div>
+                    </div>
+                    <a href="https://wa.me/923277655240" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full border border-antiqueGold/50 flex items-center justify-center text-antiqueGold hover:bg-antiqueGold hover:text-forestDeep transition" aria-label="Message Founder">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Client Reviews -->
+            <div class="lg:col-span-7">
+                <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+                    <div>
+                        <div class="text-xs font-semibold uppercase tracking-[0.2em] text-antiqueGold mb-2 ur-crisp" data-i18n="revEyebrow">Client Voices</div>
+                        <h2 class="font-serifLuxury font-bold text-3xl sm:text-4xl text-ivory" data-i18n="revTitle">Trusted Across Pakistan</h2>
+                    </div>
+                    <button id="openReviewModalBtn" type="button" class="ur-crisp px-5 py-3 rounded-xl gold-btn font-bold text-xs sm:text-sm flex items-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-star"></i>
+                        <span data-i18n="btnLeaveReview">Leave a Review / اپنا ریویو دیں</span>
+                    </button>
+                </div>
+
+                <div id="liveReviewsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div class="luxury-card rounded-2xl p-6">
+                        <div class="flex gap-1 text-antiqueGold text-xs mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="text-sm text-cream/85 leading-relaxed mb-4" data-i18n="r1">"Jamia Islamia Anwar-ul-Uloom ke Khatm-e-Bukhari ka card bohat waqar wala tha. Sab mehmaanon ne tareef ki."</p>
+                        <div class="text-sm font-semibold text-goldSoft">Maulana Tariq Mehmood</div>
+                        <div class="text-xs text-cream/60">Multan • Deeni Mehfil</div>
+                    </div>
+                    <div class="luxury-card rounded-2xl p-6">
+                        <div class="flex gap-1 text-antiqueGold text-xs mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="text-sm text-cream/85 leading-relaxed mb-4" data-i18n="r2">"Walima ke liye Standard package liya. Jab rishtedaron ne apna naam link par dekha, sab bohat khush hue."</p>
+                        <div class="text-sm font-semibold text-goldSoft">Salman Raza</div>
+                        <div class="text-xs text-cream/60">Lahore • Walima</div>
+                    </div>
+                    <div class="luxury-card rounded-2xl p-6">
+                        <div class="flex gap-1 text-antiqueGold text-xs mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="text-sm text-cream/85 leading-relaxed mb-4" data-i18n="r3">"Out-of-city guests ke liye Google Map button sab se best tha. Zero printing tension aur fast delivery!"</p>
+                        <div class="text-sm font-semibold text-goldSoft">Hamza Siddiqui</div>
+                        <div class="text-xs text-cream/60">Karachi • Barat</div>
+                    </div>
+                    <div class="luxury-card rounded-2xl p-6">
+                        <div class="flex gap-1 text-antiqueGold text-xs mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="text-sm text-cream/85 leading-relaxed mb-4" data-i18n="r4">"Hakim bhai ka kaam bohot saaf aur waqt par hai. Koh-e-Sulaiman se itna royal brand dekh kar khushi hui."</p>
+                        <div class="text-sm font-semibold text-goldSoft">Sardar Bilal Khan</div>
+                        <div class="text-xs text-cream/60">D.G. Khan • Family Event</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="max-w-6xl mx-auto px-4"><div class="section-rule"></div></div>
+
+    <!-- =========================================================
+         9. FAQ ACCORDION
+    ========================================================= -->
+    <section id="faq" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-10">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-12">
+                <div class="text-xs font-semibold uppercase tracking-[0.2em] text-antiqueGold mb-2 ur-crisp" data-i18n="faqEyebrow">Clear Answers</div>
+                <h2 class="font-serifLuxury font-bold text-3xl sm:text-5xl text-ivory" data-i18n="faqTitle">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="divide-y divide-antiqueGold/20 border-y border-antiqueGold/20">
+                <div class="faq-row">
+                    <button type="button" class="faq-trigger w-full py-5 flex items-center justify-between text-start text-sm sm:text-base font-medium text-ivory gap-4 cursor-pointer">
+                        <span data-i18n="q1">How fast is delivery?</span>
+                        <i class="fa-solid fa-plus faq-icon text-antiqueGold text-xs transition-transform"></i>
+                    </button>
+                    <div class="faq-body"><p class="pb-5 text-sm text-cream/75 leading-relaxed" data-i18n="a1">Standard delivery is 24–48 hours (Basic in 24 hours, Premium in 3–5 days). Urgent 12-hour express delivery is also available in the quote calculator.</p></div>
+                </div>
+                <div class="faq-row">
+                    <button type="button" class="faq-trigger w-full py-5 flex items-center justify-between text-start text-sm sm:text-base font-medium text-ivory gap-4 cursor-pointer">
+                        <span data-i18n="q2">How do I pay? Is it safe?</span>
+                        <i class="fa-solid fa-plus faq-icon text-antiqueGold text-xs transition-transform"></i>
+                    </button>
+                    <div class="faq-body"><p class="pb-5 text-sm text-cream/75 leading-relaxed" data-i18n="a2">You only pay 50% advance via JazzCash, EasyPaisa, or Bank Transfer. The remaining 50% is paid only after you approve your live demo.</p></div>
+                </div>
+                <div class="faq-row">
+                    <button type="button" class="faq-trigger w-full py-5 flex items-center justify-between text-start text-sm sm:text-base font-medium text-ivory gap-4 cursor-pointer">
+                        <span data-i18n="q3">Can I request revisions or update timing later?</span>
+                        <i class="fa-solid fa-plus faq-icon text-antiqueGold text-xs transition-transform"></i>
+                    </button>
+                    <div class="faq-body"><p class="pb-5 text-sm text-cream/75 leading-relaxed" data-i18n="a3">Yes! Unlike printed cards, we can update your date, timing, or venue live in minutes with zero reprinting cost.</p></div>
+                </div>
+                <div class="faq-row">
+                    <button type="button" class="faq-trigger w-full py-5 flex items-center justify-between text-start text-sm sm:text-base font-medium text-ivory gap-4 cursor-pointer">
+                        <span data-i18n="q4">Do you support both Urdu and English?</span>
+                        <i class="fa-solid fa-plus faq-icon text-antiqueGold text-xs transition-transform"></i>
+                    </button>
+                    <div class="faq-body"><p class="pb-5 text-sm text-cream/75 leading-relaxed" data-i18n="a4">Yes! Our Standard and Premium packages include a seamless Urdu (RTL) and English (LTR) language toggle so every guest can read comfortably.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         10. FOOTER & FLOATING WHATSAPP BUTTON
+    ========================================================= -->
+    <footer class="bg-forestDeep border-t border-antiqueGold/25 pt-16 pb-10 px-4 sm:px-6 lg:px-10">
+        <div class="max-w-5xl mx-auto text-center">
+            <div class="font-serifLuxury font-bold text-3xl sm:text-4xl gold-text mb-3" data-i18n="ftrHeadline">Har Dawat, Ab Digital Andaz Mein!</div>
+            <p class="text-sm text-cream/80 mb-7 max-w-lg mx-auto" data-i18n="ftrSub">Book your custom digital invitation directly with Muhammad Hakim on WhatsApp.</p>
+            <a href="https://wa.me/923277655240?text=Assalam-o-Alaikum!%20Main%20KS%20Digital%20Dawat%20ka%20order%20book%20karna%20chahta%20hoon." target="_blank" rel="noopener noreferrer" class="ur-crisp inline-flex items-center gap-2.5 px-8 py-4 rounded-xl gold-btn font-bold text-sm mb-12">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>0327-7655240</span>
+            </a>
+
+            <div class="section-rule max-w-md mx-auto mb-8"></div>
+
+            <div class="text-xs text-cream/70 space-y-2">
+                <div class="font-serifLuxury font-bold text-base text-goldSoft tracking-[0.14em] uppercase">KS Digital Dawat</div>
+                <div>Founder & Owner: <strong class="text-ivory">Muhammad Hakim</strong> • <span class="price-num">0327-7655240</span></div>
+                <div class="pt-2 flex items-center justify-center gap-4 text-cream/55">
+                    <span>&copy; 2026 KS Digital Dawat. All rights reserved.</span>
+                    <button id="openAdminBtn" type="button" class="inline-flex items-center gap-1 hover:text-antiqueGold transition cursor-pointer" title="Admin Review Moderation">
+                        <i class="fa-solid fa-lock text-[10px]"></i><span>Admin</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/923277655240?text=Assalam-o-Alaikum!%20KS%20Digital%20Dawat%20ke%20baare%20mein%20maloomat%20chahiye." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-[#25D366] text-white shadow-2xl flex items-center justify-center text-3xl hover:scale-105 transition ring-4 ring-forestDeep">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- =========================================================
+         MOBILE-FRAME LIVE PREVIEW MODAL
+    ========================================================= -->
+    <div id="previewModal" class="fixed inset-0 z-[70] hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div class="relative w-full max-w-[360px]">
+            <button id="closePreviewBtn" type="button" class="absolute -top-3 -right-3 z-30 w-9 h-9 rounded-full bg-antiqueGold text-forestDeep font-bold shadow-lg flex items-center justify-center cursor-pointer" aria-label="Close Preview">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="phone-bezel rounded-[2.4rem] p-3 bg-forestDeep">
+                <div class="rounded-[1.9rem] min-h-[455px] bg-gradient-to-b from-[#0B3B2B] via-[#052419] to-[#031811] p-6 flex flex-col justify-between text-center border border-antiqueGold/25">
+                    <div>
+                        <div id="mpBadge" class="badge-pill inline-block px-3 py-1 rounded-full bg-antiqueGold/15 border border-antiqueGold/40 text-cream text-[10px] font-bold uppercase mb-3">Showcase</div>
+                        <div id="mpBismillah" class="text-xs text-goldSoft mb-2">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+                        <h3 id="mpTitle" class="font-serifLuxury font-bold text-2xl gold-text mb-1">Title</h3>
+                        <div id="mpSubtitle" class="text-xs text-cream/70 mb-3">Subtitle</div>
+                        <div class="section-rule my-3"></div>
+                        <p id="mpDesc" class="text-xs text-cream/85 leading-relaxed mb-4">Description</p>
+                        <ul id="mpFeatures" class="text-start space-y-2 text-xs text-ivory mb-5"></ul>
+                    </div>
+                    <button id="mpOrderBtn" type="button" class="ur-crisp w-full py-3.5 rounded-xl gold-btn font-bold text-xs flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-brands fa-whatsapp text-sm"></i><span data-i18n="mpCta">Book Similar Design</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         LEAVE A REVIEW MODAL (WITH HONEYPOT + COOLDOWN)
+    ========================================================= -->
+    <div id="reviewModal" class="fixed inset-0 z-[75] hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div class="relative w-full max-w-md rounded-2xl p-6 sm:p-8 bg-forestDeep border border-antiqueGold/45 shadow-2xl">
+            <button id="closeReviewBtn" type="button" class="absolute top-4 right-4 w-8 h-8 rounded-full border border-antiqueGold/40 text-cream hover:bg-antiqueGold hover:text-forestDeep flex items-center justify-center cursor-pointer" aria-label="Close Review Modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="mb-5">
+                <div class="text-[11px] uppercase tracking-widest text-antiqueGold font-semibold ur-crisp mb-1" data-i18n="revModEyebrow">Your Feedback</div>
+                <h3 class="font-serifLuxury font-bold text-3xl gold-text" data-i18n="revModTitle">Leave a Review</h3>
+                <p class="text-xs text-cream/70 mt-1" data-i18n="revModSub">Submitted reviews appear live after quick admin approval.</p>
+            </div>
+            <form id="reviewForm" class="space-y-4">
+                <!-- Anti-spam Honeypot (hidden from real humans) -->
+                <input type="text" id="revHoneypot" name="website_url" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+
+                <div>
+                    <label for="revName" class="block text-xs text-cream mb-1.5 ur-crisp" data-i18n="lblName">Your Name *</label>
+                    <input type="text" id="revName" required maxlength="60" placeholder="e.g., Usman Tariq" class="w-full px-3.5 py-2.5 rounded-xl bg-emeraldRoyal border border-antiqueGold/30 focus:border-antiqueGold focus:outline-none text-sm text-ivory">
+                </div>
+                <div>
+                    <label for="revCity" class="block text-xs text-cream mb-1.5 ur-crisp" data-i18n="lblCity">City / Event Type *</label>
+                    <input type="text" id="revCity" required maxlength="60" placeholder="e.g., Multan • Walima" class="w-full px-3.5 py-2.5 rounded-xl bg-emeraldRoyal border border-antiqueGold/30 focus:border-antiqueGold focus:outline-none text-sm text-ivory">
+                </div>
+                <div>
+                    <span class="block text-xs text-cream mb-1.5 ur-crisp" data-i18n="lblRating">Star Rating *</span>
+                    <div id="starPicker" class="flex items-center gap-2 text-2xl cursor-pointer">
+                        <i class="fa-solid fa-star text-antiqueGold" data-star="1"></i>
+                        <i class="fa-solid fa-star text-antiqueGold" data-star="2"></i>
+                        <i class="fa-solid fa-star text-antiqueGold" data-star="3"></i>
+                        <i class="fa-solid fa-star text-antiqueGold" data-star="4"></i>
+                        <i class="fa-solid fa-star text-antiqueGold" data-star="5"></i>
+                    </div>
+                </div>
+                <div>
+                    <label for="revMsg" class="block text-xs text-cream mb-1.5 ur-crisp" data-i18n="lblMsg">Your Review *</label>
+                    <textarea id="revMsg" required rows="3" maxlength="350" placeholder="Share your experience with KS Digital Dawat..." class="w-full px-3.5 py-2.5 rounded-xl bg-emeraldRoyal border border-antiqueGold/30 focus:border-antiqueGold focus:outline-none text-sm text-ivory resize-none"></textarea>
+                </div>
+                <div id="reviewStatusMsg" class="hidden text-xs p-3 rounded-xl border"></div>
+                <button type="submit" id="revSubmitBtn" class="ur-crisp w-full py-3.5 rounded-xl gold-btn font-bold text-sm cursor-pointer" data-i18n="btnSubmitRev">Submit Review</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         SECURE ADMIN MODERATION PANEL (NO HARDCODED PASSWORD)
+    ========================================================= -->
+    <div id="adminModal" class="fixed inset-0 z-[80] hidden items-center justify-center p-4 bg-black/85 backdrop-blur-sm">
+        <div class="relative w-full max-w-2xl max-h-[90vh] flex flex-col rounded-2xl p-6 bg-forestDeep border border-antiqueGold/50 shadow-2xl">
+            <button id="closeAdminBtn" type="button" class="absolute top-4 right-4 w-8 h-8 rounded-full border border-antiqueGold/40 text-cream hover:bg-antiqueGold hover:text-forestDeep flex items-center justify-center cursor-pointer" aria-label="Close Admin Panel">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="mb-4">
+                <div class="text-[11px] uppercase tracking-widest text-antiqueGold font-semibold">KS Digital Dawat • Security</div>
+                <h3 class="font-serifLuxury font-bold text-2xl gold-text">Admin Reviews Moderation</h3>
+                <div id="adminModeBanner" class="mt-2 text-xs p-2.5 rounded-lg bg-antiqueGold/10 border border-antiqueGold/30 text-goldSoft hidden"></div>
+            </div>
+
+            <!-- Firebase Email/Password Auth Form (Shown when live Firebase is configured & signed out) -->
+            <form id="adminAuthForm" class="hidden space-y-3 py-3 border-b border-antiqueGold/20 mb-4">
+                <p class="text-xs text-cream/80">Sign in with your Firebase Admin Email & Password to moderate reviews.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <input type="email" id="adminEmail" required placeholder="Admin Email" class="px-3.5 py-2.5 rounded-xl bg-emeraldRoyal border border-antiqueGold/30 text-sm text-ivory">
+                    <input type="password" id="adminPassword" required placeholder="Admin Password" class="px-3.5 py-2.5 rounded-xl bg-emeraldRoyal border border-antiqueGold/30 text-sm text-ivory">
+                </div>
+                <div id="adminAuthError" class="hidden text-xs text-red-400"></div>
+                <button type="submit" class="px-5 py-2.5 rounded-xl gold-btn font-bold text-xs cursor-pointer">Sign In</button>
+            </form>
+
+            <!-- Moderation List View -->
+            <div id="adminModerationView" class="flex-1 overflow-y-auto space-y-4 pr-1">
+                <div class="flex items-center justify-between text-xs text-cream/70 pb-2 border-b border-antiqueGold/20">
+                    <span>Pending & Approved Reviews</span>
+                    <div class="flex items-center gap-3">
+                        <button id="adminRefreshBtn" type="button" class="text-goldSoft hover:underline cursor-pointer"><i class="fa-solid fa-rotate mr-1"></i>Refresh</button>
+                        <button id="adminSignOutBtn" type="button" class="hidden text-red-300 hover:underline cursor-pointer">Sign Out</button>
+                    </div>
+                </div>
+                <div id="adminReviewsList" class="space-y-3"></div>
+
+                <!-- Copyable Firestore Security Rules -->
+                <div class="pt-4 border-t border-antiqueGold/20">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-xs font-semibold text-goldSoft">Recommended Firestore Security Rules</span>
+                        <button id="copyRulesBtn" type="button" class="px-3 py-1 rounded-lg border border-antiqueGold/40 text-[11px] text-cream hover:bg-antiqueGold hover:text-forestDeep transition cursor-pointer">Copy Rules</button>
+                    </div>
+                    <pre id="firestoreRulesCode" class="text-[11px] leading-relaxed bg-black/50 border border-antiqueGold/20 rounded-xl p-3 text-cream/85 overflow-x-auto">rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /reviews/{reviewId} {
+      // Public can only read approved reviews
+      allow read: if resource.data.status == 'approved' || request.auth != null;
+      // Public can only create pending reviews
+      allow create: if request.resource.data.status == 'pending'
+                    &amp;&amp; request.resource.data.name is string
+                    &amp;&amp; request.resource.data.message is string;
+      // Only authenticated Admin can approve or delete
+      allow update, delete: if request.auth != null;
+    }
+  }
+}</pre>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         CORE APPLICATION SCRIPT (UI, I18N, PORTFOLIO, CALCULATOR)
+    ========================================================= -->
+    <script>
+        (function () {
+            const WA_NUMBER = '923277655240';
+            const DEMO_STORAGE_KEY = 'ks_digital_dawat_demo_reviews_v1';
+            const COOLDOWN_MS = 60000;
+            let currentLang = 'en';
+            let selectedStars = 5;
+            let lastSubmitTime = 0;
+
+            const i18n = {
+                en: {
+                    brandName: 'KS Digital Dawat',
+                    brandOrigin: 'Koh-e-Sulaiman • Pakistan',
+                    navHome: 'Home', navPortfolio: 'Portfolio', navPackages: 'Packages',
+                    navCalculator: 'Calculator', navReviews: 'Reviews', navFaq: 'FAQ', navBook: 'Order Now',
+                    heroEyebrow: 'Koh-e-Sulaiman Ki Riwayat • Digital Dawat Ki Shan',
+                    heroTitle: 'Har Dawat, Ab <span class="italic gold-text">Digital Andaz</span> Mein!',
+                    heroSub: 'Skip expensive paper printing and forgettable PDFs. We handcraft royal, mobile-first invitation websites for Weddings, Walima, Nikkah, and Deeni Gatherings — complete with live countdown, Google Maps, personalized guest names, and instant WhatsApp RSVP.',
+                    heroCtaSamples: 'View Samples', heroCtaOrder: 'Order on WhatsApp',
+                    trustDemo: 'Demo First • 50% Advance', trustDelivery: '24–48 Hours Delivery', trustPk: 'Serving All Pakistan',
+                    mockWalima: 'Walima', mockBukhari: 'Khatm-e-Bukhari', mockNikkah: 'Nikkah',
+                    cmpEyebrow: 'The Smart Shift', cmpTitle: 'Paper Cards vs. KS Digital Dawat',
+                    cmpSub: 'Save thousands on printing and give every guest an unforgettable royal experience.',
+                    cmpBadTitle: 'Traditional Paper & PDF Cards',
+                    cmpBad1: 'Costs Rs. 15,000–50,000+ in printing & courier charges.',
+                    cmpBad2: 'Static PDFs get lost inside busy WhatsApp chats.',
+                    cmpBad3: 'No Google Maps pin — guests keep calling for directions.',
+                    cmpBad4: 'One typo or timing change requires expensive reprinting.',
+                    cmpGoodTitle: 'KS Digital Dawat Smart Invite',
+                    cmpGood1: 'Starts at just Rs. 2,500 — share unlimited times worldwide.',
+                    cmpGood2: 'Greets every guest by their own name (?guest=Name).',
+                    cmpGood3: 'One-tap Google Maps navigation, countdown & RSVP button.',
+                    cmpGood4: 'Instant live edits — update venue or time in minutes.',
+                    portEyebrow: 'Live Showcase', portTitle: 'Featured Digital Invitations',
+                    fltAll: 'All', fltWedding: 'Wedding / Walima', fltReligious: 'Religious / Mehfil',
+                    badgeLive: 'Featured Showcase', badgeWedding: 'Wedding Suite', badgeNikkah: 'Nikkah Collection',
+                    p1Desc: 'Royal Emerald & Gold theme with Urdu/English toggle, personalized guest links, live countdown timer, and Google Maps pin.',
+                    p2Desc: 'Multi-event schedule tabs, marquee Google Maps directions, photo gallery, dress code note, and one-tap WhatsApp RSVP.',
+                    p3Desc: 'Graceful calligraphic layout with Dua message, venue map, optional nasheed toggle, and clean WhatsApp share card.',
+                    btnPreview: 'Open Live Preview', mpCta: 'Book Similar Design',
+                    pkgEyebrow: 'Transparent Pricing', pkgTitle: 'Choose Your Package',
+                    pkgSub: 'Pay 50% advance to start — remaining 50% only after you approve your live demo.',
+                    t1Name: 'Basic', t1Desc: 'Great for Aqiqah, Birthday & simple events.',
+                    t1f1: 'Clean single-page design', t1f2: 'Live Countdown & Google Map',
+                    t1f3: 'One language (Urdu or English)', t1f4: 'WhatsApp RSVP button',
+                    t2Badge: 'Most Popular', t2Name: 'Standard', t2Bonus: 'Free QR Code & RSVP Counter',
+                    t2f1: 'Custom royal theme & typography', t2f2: 'Urdu / English RTL toggle',
+                    t2f3: 'Personalized guest links (?guest=Name)', t2f4: 'Event schedule + direct RSVP',
+                    t3Name: 'Premium', t3Desc: 'For grand multi-event weddings & VIP hosts.',
+                    t3f1: 'Bespoke atelier design & animations', t3f2: 'Multi-day events + photo gallery',
+                    t3f3: 'Guest link generator & priority support', t3f4: 'Custom domain setup support',
+                    btnBookWa: 'Book on WhatsApp', payBank: 'Bank Transfer', payDelivery: '24–48 Hours Delivery',
+                    calcEyebrow: 'Instant Quote', calcTitle: 'Interactive Price Calculator',
+                    calcSub: 'Select your base package and add-ons for an instant PKR estimate.',
+                    calcStep1: '1. Choose Base Package', calcStep2: '2. Optional Add-ons',
+                    addExtra: 'Extra Event Page (Mehndi / Barat / Dholki)',
+                    addUrgent: 'Urgent 12-Hour Express Delivery',
+                    addDomain: 'Custom Domain (.com / .pk)',
+                    addAudio: 'Background Audio / Nasheed Toggle',
+                    calcTotalLbl: 'Estimated Total', calcSend: 'Send Quote on WhatsApp',
+                    fndEyebrow: "Founder's Note", fndTitle: 'Koh-e-Sulaiman Ki Riwayat',
+                    fndP1: '"Hospitality (Mehman-Nawazi) from the historic mountains of Koh-e-Sulaiman is the heart of KS Digital Dawat. Every family deserves an invitation that feels royal, respectful, and effortless to share."',
+                    fndP2: '"When you contact us, you speak directly with me. We build your live demo first so you can order with complete confidence."',
+                    fndRole: 'Founder & Owner • KS Digital Dawat',
+                    revEyebrow: 'Client Voices', revTitle: 'Trusted Across Pakistan',
+                    btnLeaveReview: 'Leave a Review / اپنا ریویو دیں',
+                    revModEyebrow: 'Your Feedback', revModTitle: 'Leave a Review',
+                    revModSub: 'Submitted reviews appear live after quick admin approval.',
+                    lblName: 'Your Name *', lblCity: 'City / Event Type *', lblRating: 'Star Rating *', lblMsg: 'Your Review *',
+                    btnSubmitRev: 'Submit Review',
+                    faqEyebrow: 'Clear Answers', faqTitle: 'Frequently Asked Questions',
+                    q1: 'How fast is delivery?', a1: 'Standard delivery is 24–48 hours (Basic in 24 hours, Premium in 3–5 days). Urgent 12-hour express delivery is also available in the quote calculator.',
+                    q2: 'How do I pay? Is it safe?', a2: 'You only pay 50% advance via JazzCash, EasyPaisa, or Bank Transfer. The remaining 50% is paid only after you approve your live demo.',
+                    q3: 'Can I request revisions or update timing later?', a3: 'Yes! Unlike printed cards, we can update your date, timing, or venue live in minutes with zero reprinting cost.',
+                    q4: 'Do you support both Urdu and English?', a4: 'Yes! Our Standard and Premium packages include a seamless Urdu (RTL) and English (LTR) language toggle so every guest can read comfortably.',
+                    ftrHeadline: 'Har Dawat, Ab Digital Andaz Mein!',
+                    ftrSub: 'Book your custom digital invitation directly with Muhammad Hakim on WhatsApp.'
+                },
+                ur: {
+                    brandName: 'کے ایس ڈیجیٹل دعوت',
+                    brandOrigin: 'کوہِ سلیمان • پاکستان',
+                    navHome: 'ہوم', navPortfolio: 'سیمپلز', navPackages: 'پیکجز',
+                    navCalculator: 'کیلکولیٹر', navReviews: 'ریویوز', navFaq: 'سوالات', navBook: 'آرڈر کریں',
+                    heroEyebrow: 'کوہِ سلیمان کی روایت • ڈیجیٹل دعوت کی شان',
+                    heroTitle: 'ہر دعوت، اب <span class="gold-text">ڈیجیٹل انداز</span> میں!',
+                    heroSub: 'مہنگی پرنٹنگ اور عام پی ڈی ایف کو خیرباد کہیں۔ ہم شادی، ولیمہ، نکاح اور دینی محافل کے لیے شاہی ڈیجیٹل ویب سائٹ انویٹیشن بناتے ہیں — لائیو ٹائمر، گوگل میپ، مہمان کے نام کے لنک اور واٹس ایپ تصدیق کے ساتھ۔',
+                    heroCtaSamples: 'سیمپلز دیکھیں', heroCtaOrder: 'واٹس ایپ پر آرڈر کریں',
+                    trustDemo: 'پہلے ڈیمو • 50% ایڈوانس', trustDelivery: '24 تا 48 گھنٹے ڈلیوری', trustPk: 'پورے پاکستان میں سروس',
+                    mockWalima: 'ولیمہ', mockBukhari: 'ختمِ بخاری', mockNikkah: 'نکاح',
+                    cmpEyebrow: 'جدید دور کی ضرورت', cmpTitle: 'کاغذی کارڈ بمقابلہ کے ایس ڈیجیٹل دعوت',
+                    cmpSub: 'پرنٹنگ کے ہزاروں روپے بچائیں اور ہر مہمان کو شاہی انداز میں خوش آمدید کہیں۔',
+                    cmpBadTitle: 'عام کاغذی اور پی ڈی ایف کارڈ',
+                    cmpBad1: 'پرنٹنگ اور کوریئر پر 15 سے 50 ہزار روپے کا خرچہ۔',
+                    cmpBad2: 'پی ڈی ایف فائل واٹس ایپ چیٹس میں گم ہو جاتی ہے۔',
+                    cmpBad3: 'گوگل میپ نہیں ہوتا — مہمان راستہ پوچھنے کے لیے فون کرتے ہیں۔',
+                    cmpBad4: 'وقت یا جگہ بدلنے پر سب دوبارہ پرنٹ کرانا پڑتا ہے۔',
+                    cmpGoodTitle: 'کے ایس ڈیجیٹل دعوت سمارٹ انوائٹ',
+                    cmpGood1: 'صرف 2,500 روپے سے آغاز — لامحدود شیئرنگ۔',
+                    cmpGood2: 'ہر مہمان کو اس کے اپنے نام سے خوش آمدید کہتا ہے۔',
+                    cmpGood3: 'ایک کلک پر گوگل میپ، ٹائمر اور واٹس ایپ RSVP بٹن۔',
+                    cmpGood4: 'چند منٹوں میں لائیو تبدیلی — زیرو پرنٹنگ ٹینشن۔',
+                    portEyebrow: 'لائیو شوکیس', portTitle: 'ہمارے شاہی ڈیجیٹل سیمپلز',
+                    fltAll: 'سب', fltWedding: 'شادی / ولیمہ', fltReligious: 'دینی / محفل',
+                    badgeLive: 'نمایاں پروجیکٹ', badgeWedding: 'شادی کلیکشن', badgeNikkah: 'نکاح کلیکشن',
+                    p1Desc: 'ایمرالڈ اور گولڈ شاہی تھیم، اردو/انگلش ٹوگل، مہمانوں کے ذاتی لنکس، لائیو ٹائمر اور گوگل میپ۔',
+                    p2Desc: 'ملٹی ایونٹ شیڈول، گوگل میپ لوکیشن، فوٹو گیلری اور ایک کلک پر واٹس ایپ تصدیق۔',
+                    p3Desc: 'دعائیہ کلمات، گوگل میپ راستہ، نعت/نشید بٹن اور خوبصورت واٹس ایپ شیئرنگ کارڈ۔',
+                    btnPreview: 'لائیو پریویو دیکھیں', mpCta: 'اسی انداز کا آرڈر کریں',
+                    pkgEyebrow: 'مناسب قیمتیں', pkgTitle: 'اپنا پیکج منتخب کریں',
+                    pkgSub: 'کام شروع کرنے کے لیے 50% ایڈوانس — بقیہ 50% ڈیمو پسند آنے کے بعد۔',
+                    t1Name: 'بیسک', t1Desc: 'عقیقہ، سالگرہ اور سادہ تقاریب کے لیے بہترین۔',
+                    t1f1: 'سادہ سنگل پیج ڈیزائن', t1f2: 'لائیو کاؤنٹ ڈاؤن اور گوگل میپ',
+                    t1f3: 'ایک زبان (اردو یا انگلش)', t1f4: 'واٹس ایپ RSVP بٹن',
+                    t2Badge: 'سب سے زیادہ پسندیدہ', t2Name: 'اسٹینڈرڈ', t2Bonus: 'مفت QR کوڈ اور RSVP کاؤنٹر',
+                    t2f1: 'کسٹم شاہی تھیم اور خطاطی', t2f2: 'اردو / انگلش ٹوگل',
+                    t2f3: 'مہمانوں کے نام کے ذاتی لنکس', t2f4: 'ایونٹ شیڈول اور ڈائریکٹ RSVP',
+                    t3Name: 'پریمیم', t3Desc: 'بڑی شادیوں اور ملٹی ایونٹ تقاریب کے لیے۔',
+                    t3f1: 'مکمل کسٹم شاہی ڈیزائن اور اینیمیشن', t3f2: 'ملٹی ڈے ایونٹس اور فوٹو گیلری',
+                    t3f3: 'گیسٹ لنک جنریٹر اور ترجیحی سپورٹ', t3f4: 'کسٹم ڈومین سیٹ اپ سپورٹ',
+                    btnBookWa: 'واٹس ایپ پر بک کریں', payBank: 'بینک ٹرانسفر', payDelivery: '24 تا 48 گھنٹے ڈلیوری',
+                    calcEyebrow: 'فوری تخمینہ', calcTitle: 'پرائس کیلکولیٹر',
+                    calcSub: 'اپنا بیس پیکج اور اضافی فیچرز منتخب کر کے کل رقم دیکھیں۔',
+                    calcStep1: '1۔ بیس پیکج منتخب کریں', calcStep2: '2۔ اضافی فیچرز',
+                    addExtra: 'اضافی ایونٹ پیج (مہندی / بارات / ڈھولکی)',
+                    addUrgent: 'فوری 12 گھنٹے کی ڈلیوری',
+                    addDomain: 'کسٹم ڈومین (.com / .pk)',
+                    addAudio: 'بیک گراؤنڈ آڈیو / نشید بٹن',
+                    calcTotalLbl: 'کل تخمینی رقم', calcSend: 'یہ کوٹیشن واٹس ایپ پر بھیجیں',
+                    fndEyebrow: 'بانی کا پیغام', fndTitle: 'کوہِ سلیمان کی روایت',
+                    fndP1: '"کوہِ سلیمان کی تاریخی سرزمین سے مہمان نوازی ہماری پہچان ہے۔ ہر خاندان کو ایسا شاہی دعوت نامہ ملنا چاہیے جو باوقار بھی ہو اور شیئر کرنا بھی آسان ہو۔"',
+                    fndP2: '"جب آپ ہم سے رابطہ کرتے ہیں تو آپ کی بات براہِ راست مجھ سے ہوتی ہے۔ ہم پہلے ڈیمو تیار کرتے ہیں تاکہ آپ اطمینان سے آرڈر کر سکیں۔"',
+                    fndRole: 'بانی اور مالک • کے ایس ڈیجیٹل دعوت',
+                    revEyebrow: 'کلائنٹس کی آراء', revTitle: 'پورے پاکستان کا اعتماد',
+                    btnLeaveReview: 'اپنا ریویو دیں / Leave a Review',
+                    revModEyebrow: 'آپ کی رائے', revModTitle: 'اپنا ریویو لکھیں',
+                    revModSub: 'آپ کا ریویو ایڈمن کی منظوری کے بعد ویب سائٹ پر لائیو نظر آئے گا۔',
+                    lblName: 'آپ کا نام *', lblCity: 'شہر / تقریب کی قسم *', lblRating: 'اسٹار ریٹنگ *', lblMsg: 'آپ کا پیغام *',
+                    btnSubmitRev: 'ریویو جمع کرائیں',
+                    faqEyebrow: 'واضح جوابات', faqTitle: 'اکثر پوچھے جانے والے سوالات',
+                    q1: 'ڈلیوری کتنے وقت میں ہوتی ہے؟', a1: 'عام ڈلیوری 24 سے 48 گھنٹے میں ہوتی ہے (پریمیم 3 تا 5 دن)۔ فوری 12 گھنٹے کی ڈلیوری بھی دستیاب ہے۔',
+                    q2: 'پیمنٹ کیسے کریں؟ کیا یہ محفوظ ہے؟', a2: 'صرف 50% ایڈوانس جاز کیش، ایزی پیسہ یا بینک ٹرانسفر کے ذریعے۔ بقیہ 50% لائیو ڈیمو پسند آنے کے بعد۔',
+                    q3: 'کیا تاریخ یا وقت بعد میں تبدیل ہو سکتا ہے؟', a3: 'جی ہاں! کاغذی کارڈ کے برعکس ہم چند منٹوں میں تبدیلی کر دیتے ہیں بغیر کسی اضافی پرنٹنگ خرچ کے۔',
+                    q4: 'کیا اردو اور انگلش دونوں زبانیں دستیاب ہیں؟', a4: 'جی ہاں! اسٹینڈرڈ اور پریمیم پیکجز میں اردو اور انگلش دونوں کا ٹوگل شامل ہوتا ہے۔',
+                    ftrHeadline: 'ہر دعوت، اب ڈیجیٹل انداز میں!',
+                    ftrSub: 'اپنا کسٹم ڈیجیٹل دعوت نامہ براہِ راست محمد حاکم سے واٹس ایپ پر بک کریں۔'
+                }
+            };
+
+            const heroMockups = {
+                walima: {
+                    header: 'Bismillah-ir-Rahman-ir-Rahim', guest: 'Mohtaram Guest Sahab,',
+                    title: 'Hamza & Ayesha', subtitle: 'Royal Walima Ceremony',
+                    date: 'Saturday • 27 December • 7:00 PM', venue: 'Pearl Continental Marquee, Multan',
+                    days: '14', hours: '08', mins: '42',
+                    bg: 'linear-gradient(180deg, #340D12 0%, #190508 55%, #051610 100%)'
+                },
+                bukhari: {
+                    header: 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ', guest: 'Mohtaram Ulama-e-Kiram & Mehman,',
+                    title: 'Khatm-e-Bukhari', subtitle: 'Jamia Islamia Anwar-ul-Uloom',
+                    date: 'Sunday • 27 December • 10:00 AM', venue: 'Jamia Islamia, Multan',
+                    days: '08', hours: '04', mins: '19',
+                    bg: 'linear-gradient(180deg, #0B3B2B 0%, #052419 55%, #031811 100%)'
+                },
+                nikkah: {
+                    header: 'BarakAllahu Lakuma', guest: 'Dear Family & Friends,',
+                    title: 'Bilal & Fatima', subtitle: 'Elegant Nikkah Ceremony',
+                    date: 'Friday • 15 January • 4:30 PM', venue: 'Royal Orchard Hall, Lahore',
+                    days: '26', hours: '11', mins: '05',
+                    bg: 'linear-gradient(180deg, #133A2E 0%, #082119 55%, #031811 100%)'
+                }
+            };
+
+            const previewData = {
+                bukhari: {
+                    badge: 'Featured Showcase', bismillah: 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ',
+                    title: 'Khatm-e-Bukhari Shareef', subtitle: 'Jamia Islamia Anwar-ul-Uloom, Multan',
+                    desc: 'Dignified emerald & gold invitation crafted for scholars and honored guests.',
+                    features: ['Instant Urdu / English Toggle', 'Personalized guest links (?guest=Name)', 'Countdown timer & Google Map', 'Clean mobile-first design'],
+                    wa: 'Khatm-e-Bukhari Shareef (Jamia Islamia Anwar-ul-Uloom)'
+                },
+                walima: {
+                    badge: 'Wedding Suite', bismillah: 'Bismillah-ir-Rahman-ir-Rahim',
+                    title: 'Hamza & Ayesha', subtitle: 'Royal Barat & Walima',
+                    desc: 'Rich maroon, ivory & antique gold theme designed for grand Pakistani weddings.',
+                    features: ['Separate Barat & Walima tabs', 'One-tap Google Maps pin', 'Direct WhatsApp RSVP', 'Photo gallery & dress code note'],
+                    wa: 'Royal Barat & Walima (Hamza & Ayesha style)'
+                },
+                nikkah: {
+                    badge: 'Nikkah Collection', bismillah: 'BarakAllahu Lakuma',
+                    title: 'Bilal & Fatima', subtitle: 'Elegant Nikkah Ceremony',
+                    desc: 'Graceful emerald & ivory calligraphy with effortless WhatsApp sharing.',
+                    features: ['Dua & family welcome note', 'Venue directions on Google Maps', 'Optional Naat/Nasheed toggle', 'Clean mobile view'],
+                    wa: 'Elegant Nikkah (Bilal & Fatima style)'
+                }
+            };
+
+            function escapeHtml(str) {
+                const div = document.createElement('div');
+                div.textContent = str || '';
+                return div.innerHTML;
+            }
+
+            function buildStars(count) {
+                const safe = Math.max(1, Math.min(5, Number(count) || 5));
+                let out = '';
+                for (let i = 1; i <= 5; i++) {
+                    out += '<i class="fa-solid fa-star ' + (i <= safe ? 'text-antiqueGold' : 'text-antiqueGold/25') + '"></i>';
+                }
+                return out;
+            }
+
+            function updateLanguage() {
+                currentLang = currentLang === 'en' ? 'ur' : 'en';
+                const html = document.documentElement;
+                html.setAttribute('lang', currentLang);
+                html.setAttribute('dir', currentLang === 'ur' ? 'rtl' : 'ltr');
+                html.setAttribute('data-lang', currentLang);
+                document.getElementById('langToggleLabel').textContent = currentLang === 'ur' ? 'EN' : 'اردو';
+                document.querySelectorAll('[data-i18n]').forEach(el => {
+                    const key = el.getAttribute('data-i18n');
+                    if (i18n[currentLang][key] !== undefined) {
+                        el.innerHTML = i18n[currentLang][key];
+                    }
+                });
+            }
+
+            function updateQuoteTotal() {
+                const pkg = document.querySelector('input[name="calcPkg"]:checked');
+                let total = parseInt(pkg ? pkg.value : '5000', 10);
+                document.querySelectorAll('.calc-addon:checked').forEach(cb => {
+                    total += parseInt(cb.getAttribute('data-price') || '0', 10);
+                });
+                document.getElementById('quoteTotal').textContent = 'Rs. ' + total.toLocaleString('en-PK');
+            }
+
+            function sendQuoteWhatsApp() {
+                const pkg = document.querySelector('input[name="calcPkg"]:checked');
+                const pkgLabel = pkg ? pkg.getAttribute('data-label') : 'Standard';
+                const pkgPrice = parseInt(pkg ? pkg.value : '5000', 10);
+                let total = pkgPrice;
+                const addons = [];
+                document.querySelectorAll('.calc-addon:checked').forEach(cb => {
+                    const p = parseInt(cb.getAttribute('data-price') || '0', 10);
+                    total += p;
+                    addons.push(cb.getAttribute('data-name') + ' (+Rs. ' + p.toLocaleString('en-PK') + ')');
+                });
+                let msg = 'Assalam-o-Alaikum! *KS Digital Dawat* Custom Quote:\n\n';
+                msg += '• Base Package: *' + pkgLabel + '* (Rs. ' + pkgPrice.toLocaleString('en-PK') + ')\n';
+                msg += addons.length ? '• Add-ons:\n  - ' + addons.join('\n  - ') + '\n' : '• Add-ons: None\n';
+                msg += '\n*Estimated Total: Rs. ' + total.toLocaleString('en-PK') + '*\nPlease confirm my booking slot.';
+                window.open('https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+            }
+
+            function setReviewStars(n) {
+                selectedStars = n;
+                document.querySelectorAll('#starPicker i').forEach(star => {
+                    const v = parseInt(star.getAttribute('data-star'), 10);
+                    star.classList.toggle('text-antiqueGold', v <= n);
+                    star.classList.toggle('text-antiqueGold/30', v > n);
+                });
+            }
+
+            // Local Demo Mode helpers (exposed safely for Firebase module integration)
+            function getDemoReviews() {
+                try {
+                    const raw = localStorage.getItem(DEMO_STORAGE_KEY);
+                    return raw ? JSON.parse(raw) : [];
+                } catch (_) {
+                    return [];
+                }
+            }
+
+            function saveDemoReviews(items) {
+                try {
+                    localStorage.setItem(DEMO_STORAGE_KEY, JSON.stringify(items));
+                } catch (_) {}
+            }
+
+            function renderDynamicReviews(approvedList) {
+                const grid = document.getElementById('liveReviewsGrid');
+                if (!grid) return;
+                grid.querySelectorAll('.dynamic-review-card').forEach(el => el.remove());
+                approvedList.slice().reverse().forEach(rev => {
+                    const card = document.createElement('div');
+                    card.className = 'dynamic-review-card luxury-card rounded-2xl p-6 border-antiqueGold/45';
+                    card.innerHTML =
+                        '<div class="flex gap-1 text-xs mb-3">' + buildStars(rev.rating) + '</div>' +
+                        '<p class="text-sm text-cream/85 leading-relaxed mb-4">"' + escapeHtml(rev.message) + '"</p>' +
+                        '<div class="text-sm font-semibold text-goldSoft">' + escapeHtml(rev.name) + '</div>' +
+                        '<div class="text-xs text-cream/60">' + escapeHtml(rev.city) + '</div>';
+                    grid.prepend(card);
+                });
+            }
+
+            function renderAdminList(items, handlers) {
+                const list = document.getElementById('adminReviewsList');
+                if (!list) return;
+                if (!items.length) {
+                    list.innerHTML = '<div class="text-center text-xs text-cream/60 py-6">No submitted reviews yet.</div>';
+                    return;
+                }
+                list.innerHTML = items.map(rev => {
+                    const isPending = rev.status !== 'approved';
+                    return (
+                        '<div class="p-4 rounded-xl bg-emeraldRoyal border ' + (isPending ? 'border-amber-400/50' : 'border-antiqueGold/30') + ' flex flex-col sm:flex-row sm:items-start justify-between gap-3">' +
+                            '<div class="flex-1 min-w-0">' +
+                                '<div class="flex flex-wrap items-center gap-2 mb-1">' +
+                                    '<span class="text-sm font-semibold text-goldSoft">' + escapeHtml(rev.name) + '</span>' +
+                                    '<span class="text-[11px] text-cream/65">(' + escapeHtml(rev.city) + ')</span>' +
+                                    '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase ' + (isPending ? 'bg-amber-500/20 text-amber-300' : 'bg-emerald-500/20 text-emerald-300') + '">' + (isPending ? 'Pending' : 'Approved') + '</span>' +
+                                '</div>' +
+                                '<div class="flex gap-1 text-[10px] mb-1.5">' + buildStars(rev.rating) + '</div>' +
+                                '<p class="text-xs text-cream/85 leading-relaxed">"' + escapeHtml(rev.message) + '"</p>' +
+                            '</div>' +
+                            '<div class="flex sm:flex-col gap-2 shrink-0">' +
+                                (isPending ? '<button type="button" data-action="approve" data-id="' + escapeHtml(rev.id) + '" class="admin-item-btn px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold cursor-pointer">Approve</button>' : '') +
+                                '<button type="button" data-action="delete" data-id="' + escapeHtml(rev.id) + '" class="admin-item-btn px-3 py-1.5 rounded-lg bg-red-600/80 hover:bg-red-500 text-white text-xs font-semibold cursor-pointer">Delete</button>' +
+                            '</div>' +
+                        '</div>'
+                    );
+                }).join('');
+
+                list.querySelectorAll('.admin-item-btn').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const action = btn.getAttribute('data-action');
+                        const id = btn.getAttribute('data-id');
+                        if (action === 'approve') handlers.onApprove(id);
+                        if (action === 'delete') handlers.onDelete(id);
+                    });
+                });
+            }
+
+            // Expose safe bridge for Firebase module
+            window.KSApp = {
+                escapeHtml,
+                renderDynamicReviews,
+                renderAdminList,
+                getDemoReviews,
+                saveDemoReviews,
+                getSelectedStars: () => selectedStars,
+                resetStars: () => setReviewStars(5),
+                getLang: () => currentLang,
+                checkCooldown: () => (Date.now() - lastSubmitTime < COOLDOWN_MS),
+                markSubmitted: () => { lastSubmitTime = Date.now(); },
+                onSubmitReview: null,
+                onRefreshAdmin: null
+            };
+
+            document.addEventListener('DOMContentLoaded', function () {
+                // Language toggle
+                document.getElementById('langToggle').addEventListener('click', updateLanguage);
+
+                // Mobile menu
+                const mobileMenu = document.getElementById('mobileMenu');
+                document.getElementById('mobileMenuBtn').addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+                document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                    link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+                });
+
+                // Hero mockup switcher
+                document.querySelectorAll('.hero-mock-tab').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const key = btn.getAttribute('data-mock');
+                        const d = heroMockups[key];
+                        if (!d) return;
+                        document.getElementById('mockHeader').textContent = d.header;
+                        document.getElementById('mockGuest').textContent = d.guest;
+                        document.getElementById('mockTitle').textContent = d.title;
+                        document.getElementById('mockSubtitle').textContent = d.subtitle;
+                        document.getElementById('mockDate').textContent = d.date;
+                        document.getElementById('mockVenue').textContent = d.venue;
+                        document.getElementById('mcDays').textContent = d.days;
+                        document.getElementById('mcHours').textContent = d.hours;
+                        document.getElementById('mcMins').textContent = d.mins;
+                        document.getElementById('heroMockScreen').style.background = d.bg;
+                        document.querySelectorAll('.hero-mock-tab').forEach(t => {
+                            const active = t === btn;
+                            t.classList.toggle('bg-antiqueGold', active);
+                            t.classList.toggle('text-forestDeep', active);
+                            t.classList.toggle('border-antiqueGold', active);
+                            t.classList.toggle('text-cream', !active);
+                        });
+                    });
+                });
+
+                // Portfolio filters
+                document.querySelectorAll('.filter-btn').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const cat = btn.getAttribute('data-filter');
+                        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                        btn.classList.add('active');
+                        document.querySelectorAll('.portfolio-item').forEach(item => {
+                            item.style.display = (cat === 'all' || item.getAttribute('data-cat') === cat) ? 'flex' : 'none';
+                        });
+                    });
+                });
+
+                // Portfolio mobile preview modal
+                const previewModal = document.getElementById('previewModal');
+                document.querySelectorAll('.open-preview-btn').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const d = previewData[btn.getAttribute('data-preview')];
+                        if (!d) return;
+                        document.getElementById('mpBadge').textContent = d.badge;
+                        document.getElementById('mpBismillah').textContent = d.bismillah;
+                        document.getElementById('mpTitle').textContent = d.title;
+                        document.getElementById('mpSubtitle').textContent = d.subtitle;
+                        document.getElementById('mpDesc').textContent = d.desc;
+                        document.getElementById('mpFeatures').innerHTML = d.features.map(f =>
+                            '<li class="flex items-start gap-2"><i class="fa-solid fa-check text-antiqueGold mt-1 text-[10px]"></i><span>' + escapeHtml(f) + '</span></li>'
+                        ).join('');
+                        document.getElementById('mpOrderBtn').onclick = () => {
+                            const msg = 'Assalam-o-Alaikum! Mujhe *' + d.wa + '* jaisa KS Digital Dawat design banwana hai.';
+                            window.open('https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+                        };
+                        previewModal.classList.remove('hidden');
+                        previewModal.classList.add('flex');
+                    });
+                });
+                document.getElementById('closePreviewBtn').addEventListener('click', () => {
+                    previewModal.classList.add('hidden');
+                    previewModal.classList.remove('flex');
+                });
+                previewModal.addEventListener('click', e => {
+                    if (e.target === previewModal) {
+                        previewModal.classList.add('hidden');
+                        previewModal.classList.remove('flex');
+                    }
+                });
+
+                // Package booking buttons
+                document.querySelectorAll('.book-pkg-btn').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const pkg = btn.getAttribute('data-pkg');
+                        const msg = 'Assalam-o-Alaikum! Main *KS Digital Dawat* se *' + pkg + '* book karna chahta hoon.';
+                        window.open('https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+                    });
+                });
+
+                // Quote calculator listeners
+                document.querySelectorAll('input[name="calcPkg"], .calc-addon').forEach(el => {
+                    el.addEventListener('change', updateQuoteTotal);
+                });
+                document.getElementById('sendQuoteBtn').addEventListener('click', sendQuoteWhatsApp);
+                updateQuoteTotal();
+
+                // FAQ accordion
+                document.querySelectorAll('.faq-trigger').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const row = btn.closest('.faq-row');
+                        const isOpen = row.classList.contains('open');
+                        document.querySelectorAll('.faq-row').forEach(r => r.classList.remove('open'));
+                        if (!isOpen) row.classList.add('open');
+                    });
+                });
+
+                // Review modal controls
+                const reviewModal = document.getElementById('reviewModal');
+                document.getElementById('openReviewModalBtn').addEventListener('click', () => {
+                    reviewModal.classList.remove('hidden');
+                    reviewModal.classList.add('flex');
+                });
+                document.getElementById('closeReviewBtn').addEventListener('click', () => {
+                    reviewModal.classList.add('hidden');
+                    reviewModal.classList.remove('flex');
+                });
+                reviewModal.addEventListener('click', e => {
+                    if (e.target === reviewModal) {
+                        reviewModal.classList.add('hidden');
+                        reviewModal.classList.remove('flex');
+                    }
+                });
+
+                // Star picker
+                document.querySelectorAll('#starPicker i').forEach(star => {
+                    star.addEventListener('click', () => setReviewStars(parseInt(star.getAttribute('data-star'), 10)));
+                });
+
+                // Review form submit (delegates to Firebase/Demo handler)
+                document.getElementById('reviewForm').addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    if (typeof window.KSApp.onSubmitReview === 'function') {
+                        window.KSApp.onSubmitReview();
+                    }
+                });
+
+                // Admin modal controls
+                const adminModal = document.getElementById('adminModal');
+                document.getElementById('openAdminBtn').addEventListener('click', () => {
+                    adminModal.classList.remove('hidden');
+                    adminModal.classList.add('flex');
+                    if (typeof window.KSApp.onRefreshAdmin === 'function') {
+                        window.KSApp.onRefreshAdmin();
+                    }
+                });
+                document.getElementById('closeAdminBtn').addEventListener('click', () => {
+                    adminModal.classList.add('hidden');
+                    adminModal.classList.remove('flex');
+                });
+                adminModal.addEventListener('click', e => {
+                    if (e.target === adminModal) {
+                        adminModal.classList.add('hidden');
+                        adminModal.classList.remove('flex');
+                    }
+                });
+                document.getElementById('adminRefreshBtn').addEventListener('click', () => {
+                    if (typeof window.KSApp.onRefreshAdmin === 'function') {
+                        window.KSApp.onRefreshAdmin();
+                    }
+                });
+
+                // Copy Firestore rules button
+                document.getElementById('copyRulesBtn').addEventListener('click', () => {
+                    const rulesText = document.getElementById('firestoreRulesCode').innerText;
+                    const temp = document.createElement('textarea');
+                    temp.value = rulesText;
+                    document.body.appendChild(temp);
+                    temp.select();
+                    try {
+                        document.execCommand('copy');
+                        const b = document.getElementById('copyRulesBtn');
+                        b.textContent = 'Copied!';
+                        setTimeout(() => { b.textContent = 'Copy Rules'; }, 1800);
+                    } catch (_) {}
+                    document.body.removeChild(temp);
+                });
+
+                // Initial render from local Demo Mode (overridden cleanly if live Firebase connects)
+                renderDynamicReviews(getDemoReviews().filter(r => r.status === 'approved'));
+            });
+        })();
+    </script>
+
+    <!-- =========================================================
+         FIREBASE v10 MODULAR (AUTH + FIRESTORE) WITH SAFE DEMO FALLBACK
+    ========================================================= -->
+    <script type="module">
+        // Replace placeholder values below with your real Firebase project config to enable live cloud reviews.
+        // While placeholder values remain, the site runs cleanly in localStorage Demo Mode with zero errors.
+        const firebaseConfig = {
+            apiKey: "YOUR_API_KEY",
+            authDomain: "YOUR_PROJECT.firebaseapp.com",
+            projectId: "YOUR_PROJECT_ID",
+            storageBucket: "YOUR_PROJECT.appspot.com",
+            messagingSenderId: "YOUR_SENDER_ID",
+            appId: "YOUR_APP_ID"
+        };
+
+        const isPlaceholderConfig = !firebaseConfig.apiKey || firebaseConfig.apiKey === "YOUR_API_KEY";
+        const app = window.KSApp;
+
+        const modeBanner = document.getElementById('adminModeBanner');
+        const authForm = document.getElementById('adminAuthForm');
+        const authError = document.getElementById('adminAuthError');
+        const signOutBtn = document.getElementById('adminSignOutBtn');
+        const statusBox = document.getElementById('reviewStatusMsg');
+
+        function showStatus(isOk, text) {
+            statusBox.className = 'text-xs p-3 rounded-xl border block ' + (isOk
+                ? 'border-antiqueGold/45 bg-antiqueGold/10 text-goldSoft'
+                : 'border-red-400/45 bg-red-950/50 text-red-300');
+            statusBox.textContent = text;
+        }
+
+        function refreshDemoAdmin() {
+            const items = app.getDemoReviews().sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+            app.renderDynamicReviews(items.filter(r => r.status === 'approved'));
+            app.renderAdminList(items, {
+                onApprove: (id) => {
+                    const updated = app.getDemoReviews().map(r => r.id === id ? { ...r, status: 'approved' } : r);
+                    app.saveDemoReviews(updated);
+                    refreshDemoAdmin();
+                },
+                onDelete: (id) => {
+                    const updated = app.getDemoReviews().filter(r => r.id !== id);
+                    app.saveDemoReviews(updated);
+                    refreshDemoAdmin();
+                }
+            });
+        }
+
+        function setupDemoMode() {
+            modeBanner.classList.remove('hidden');
+            modeBanner.textContent = 'Demo Mode Active: Add your Firebase project config in index.html to enable live cloud reviews & Admin Email/Password Auth.';
+            authForm.classList.add('hidden');
+            signOutBtn.classList.add('hidden');
+
+            app.onRefreshAdmin = refreshDemoAdmin;
+            app.onSubmitReview = () => {
+                // Honeypot spam trap
+                if (document.getElementById('revHoneypot').value.trim() !== '') return;
+                if (app.checkCooldown()) {
+                    showStatus(false, app.getLang() === 'ur'
+                        ? 'براہ کرم نیا ریویو بھیجنے سے پہلے 60 سیکنڈ انتظار کریں۔'
+                        : 'Please wait 60 seconds before submitting another review.');
+                    return;
+                }
+                const name = document.getElementById('revName').value.trim();
+                const city = document.getElementById('revCity').value.trim();
+                const message = document.getElementById('revMsg').value.trim();
+                if (!name || !city || !message) return;
+
+                const items = app.getDemoReviews();
+                items.push({
+                    id: 'demo_' + Date.now(),
+                    name,
+                    city,
+                    rating: app.getSelectedStars(),
+                    message,
+                    status: 'pending',
+                    createdAt: Date.now()
+                });
+                app.saveDemoReviews(items);
+                app.markSubmitted();
+                document.getElementById('reviewForm').reset();
+                app.resetStars();
+                showStatus(true, app.getLang() === 'ur'
+                    ? 'شکریہ! آپ کا ریویو محفوظ ہو گیا ہے۔ ایڈمن پینل (Demo Mode) سے اسے Approve یا Delete کر کے چیک کریں۔'
+                    : 'Shukriya! Review submitted (Pending). Open Footer → Admin to test Approving or Deleting it.');
+            };
+        }
+
+        async function setupLiveFirebase() {
+            try {
+                const { initializeApp } = await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js");
+                const { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } = await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js");
+                const { getFirestore, collection, addDoc, getDocs, updateDoc, deleteDoc, doc, query, where } = await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js");
+
+                const fbApp = initializeApp(firebaseConfig);
+                const auth = getAuth(fbApp);
+                const db = getFirestore(fbApp);
+                const reviewsCol = collection(db, 'reviews');
+
+                async function loadApprovedPublic() {
+                    const q = query(reviewsCol, where('status', '==', 'approved'));
+                    const snap = await getDocs(q);
+                    const list = [];
+                    snap.forEach(d => list.push({ id: d.id, ...d.data() }));
+                    list.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+                    app.renderDynamicReviews(list);
+                }
+
+                async function loadAllForAdmin() {
+                    if (!auth.currentUser) {
+                        app.renderAdminList([], { onApprove: () => {}, onDelete: () => {} });
+                        return;
+                    }
+                    const snap = await getDocs(reviewsCol);
+                    const list = [];
+                    snap.forEach(d => list.push({ id: d.id, ...d.data() }));
+                    list.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+                    app.renderAdminList(list, {
+                        onApprove: async (id) => {
+                            await updateDoc(doc(db, 'reviews', id), { status: 'approved' });
+                            await loadAllForAdmin();
+                            await loadApprovedPublic();
+                        },
+                        onDelete: async (id) => {
+                            await deleteDoc(doc(db, 'reviews', id));
+                            await loadAllForAdmin();
+                            await loadApprovedPublic();
+                        }
+                    });
+                }
+
+                onAuthStateChanged(auth, (user) => {
+                    if (user) {
+                        authForm.classList.add('hidden');
+                        signOutBtn.classList.remove('hidden');
+                        modeBanner.classList.remove('hidden');
+                        modeBanner.textContent = 'Signed in as Admin: ' + (user.email || '');
+                        loadAllForAdmin();
+                    } else {
+                        authForm.classList.remove('hidden');
+                        signOutBtn.classList.add('hidden');
+                        modeBanner.classList.add('hidden');
+                    }
+                });
+
+                authForm.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    authError.classList.add('hidden');
+                    try {
+                        const email = document.getElementById('adminEmail').value.trim();
+                        const pass = document.getElementById('adminPassword').value;
+                        await signInWithEmailAndPassword(auth, email, pass);
+                        authForm.reset();
+                    } catch (err) {
+                        authError.textContent = 'Sign-in failed. Check your Admin Email & Password.';
+                        authError.classList.remove('hidden');
+                    }
+                });
+
+                signOutBtn.addEventListener('click', () => signOut(auth));
+
+                app.onRefreshAdmin = loadAllForAdmin;
+                app.onSubmitReview = async () => {
+                    if (document.getElementById('revHoneypot').value.trim() !== '') return;
+                    if (app.checkCooldown()) {
+                        showStatus(false, 'Please wait 60 seconds before submitting another review.');
+                        return;
+                    }
+                    const name = document.getElementById('revName').value.trim();
+                    const city = document.getElementById('revCity').value.trim();
+                    const message = document.getElementById('revMsg').value.trim();
+                    if (!name || !city || !message) return;
+
+                    try {
+                        await addDoc(reviewsCol, {
+                            name,
+                            city,
+                            rating: app.getSelectedStars(),
+                            message,
+                            status: 'pending',
+                            createdAt: Date.now()
+                        });
+                        app.markSubmitted();
+                        document.getElementById('reviewForm').reset();
+                        app.resetStars();
+                        showStatus(true, app.getLang() === 'ur'
+                            ? 'شکریہ! آپ کا ریویو ایڈمن کی منظوری کے بعد لائیو ہو جائے گا۔'
+                            : 'Shukriya! Your review will go live after admin approval.');
+                    } catch (err) {
+                        showStatus(false, 'Could not submit review right now. Please try again.');
+                    }
+                };
+
+                await loadApprovedPublic();
+            } catch (_) {
+                // Safe fallback if offline or CDN blocked
+                setupDemoMode();
+            }
+        }
+
+        if (isPlaceholderConfig) {
+            setupDemoMode();
+        } else {
+            setupLiveFirebase();
+        }
+    </script>
+</body>
+</html>
